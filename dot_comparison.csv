@@ -1,0 +1,13 @@
+model,thinking,cell,removed_U05C1,tokens_dotted,tokens_undotted,token_delta,user_ids
+gemma-4-31B-it,False,E,3,66,63,3,236977 185532 237076
+gemma-4-31B-it,False,F,3,66,63,3,236977 69622 218790
+gemma-4-31B-it,False,G,3,66,63,3,236977 185532 237076
+gemma-4-31B-it,False,H,3,66,63,3,236977 69622 218790
+gemma-4-31B-it,False,removed_condition,2,51,49,2,236977 185532 237076
+gemma-4-31B-it,False,removed_sun,2,51,49,2,236977 69622 218790
+gemma-4-31B-it,True,E,3,64,61,3,236977 185532 237076
+gemma-4-31B-it,True,F,3,64,61,3,236977 69622 218790
+gemma-4-31B-it,True,G,3,64,61,3,236977 185532 237076
+gemma-4-31B-it,True,H,3,64,61,3,236977 69622 218790
+gemma-4-31B-it,True,removed_condition,2,49,47,2,236977 185532 237076
+gemma-4-31B-it,True,removed_sun,2,49,47,2,236977 69622 218790

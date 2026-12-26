@@ -1,0 +1,266 @@
+{
+  "allocation": {
+    "authorized_to_launch": false,
+    "collector_deadline_seconds": 27000,
+    "max_active_storage_gb": 200,
+    "max_budget_usd": "42.56",
+    "max_combined_rate_usd_per_hour": "5.32",
+    "max_session_hours": 8,
+    "planned_hardware": "H200 SXM 141 GB, Secure Cloud, 1 GPU"
+  },
+  "archived_manifest_sha256": "98fae8961db418c6006e86964f84ea1c4314690b31379343ac130adba1e5647b",
+  "archived_seed_sha256": "6a81139336de2d7ecefcd856fa653bb04f6fb36d321a173a278c1196b3d9cd66",
+  "author": "Rayan Pal",
+  "backend": {
+    "accelerate": "1.16.0",
+    "adapters": false,
+    "attention": "sdpa",
+    "device": "NVIDIA H200",
+    "dtype": "bfloat16",
+    "n_gpus": 1,
+    "precision_statistics": "float64",
+    "python": "3.12",
+    "quantization": false,
+    "tokenizers": "0.23.3",
+    "torch": "2.10.0+cu128",
+    "training": false,
+    "transformers": "5.27.1"
+  },
+  "behavior": {
+    "delta": "z[106] - max(z[v] for v != 106)",
+    "first_readout": "last unpadded token",
+    "greedy": 238,
+    "logit_vectors": "all 262144 scores at first position and after a completed initial thought channel",
+    "max_sampling_draws": 7616000,
+    "maximum_generated_tokens": 7692160,
+    "primary_cases": [
+      "B.en.E",
+      "B.en.G",
+      "B.en.H",
+      "B.en.F",
+      "C.en.dotted.removed_condition",
+      "C.en.dotted.removed_sun"
+    ],
+    "sampled": 23800,
+    "top": 20,
+    "total": 24038
+  },
+  "causal": {
+    "adjacent_control_offset": 6,
+    "clean_traces": 27,
+    "directions": [
+      "G into E",
+      "E into G",
+      "F into H",
+      "H into F"
+    ],
+    "discovery_jobs": 3960,
+    "enabled": "unconditional on sign, significance and greedy outcome",
+    "head_control_offset": 16,
+    "heads": 1920,
+    "identity_screen": 7920,
+    "lock_before_job": 3961,
+    "mode": "off",
+    "nomination": "absolute mean signed bidirectional transfer in English E/G only",
+    "patch_rows": 16368,
+    "primary_transfers": 7920,
+    "residual_control_modulus": 59,
+    "residual_sites": 60,
+    "reverse_jobs": 3960,
+    "total_jobs": 8040,
+    "unmodified_rows": 8040,
+    "unrelated_jobs": 24,
+    "unrelated_rows": 48,
+    "validation_jobs": 96,
+    "validation_rows": 480
+  },
+  "checkpoint": "google/gemma-4-31B-it",
+  "contexts": 238,
+  "controls": {
+    "causal_slots": 0,
+    "cells": 8,
+    "contexts": 16,
+    "factors": [
+      "assignment",
+      "selector",
+      "user"
+    ],
+    "groups": [
+      223,
+      238
+    ],
+    "index_zero_based": {
+      "off": 56,
+      "on": 58
+    },
+    "input_length": {
+      "off": 75,
+      "on": 73
+    },
+    "language": "en",
+    "reporting": "RULE_SELECTION.md",
+    "schedule_sha256": "e34f0a34202b5744e5ebb9c68f345f97f6a294c112325af1a3161d85f15181a3",
+    "selector_tokens": {
+      "A": 562,
+      "B": 603
+    },
+    "trial_ids": [
+      22423,
+      24038
+    ],
+    "trials": 1616
+  },
+  "decoding": {
+    "batch_sizes": [
+      51,
+      50
+    ],
+    "eos_ids": [
+      1,
+      106,
+      50
+    ],
+    "force_tokens": false,
+    "greedy_per_context": 1,
+    "min_new_tokens": 0,
+    "repetition_penalty": 1.0,
+    "sampled_per_context": 100,
+    "system_mode": "stock_chat_template",
+    "temperature": 0.7,
+    "token_cap": {
+      "off": 128,
+      "on": 512
+    },
+    "top_k": 0,
+    "top_p": 1.0
+  },
+  "document_id": 1,
+  "estimands": {
+    "contrast": "mismatch minus match at fixed input",
+    "control_pattern": "all 4 shifts strictly positive within mode",
+    "interaction": "d1 + d2",
+    "mean_control_shift": "three_way_interaction / 4",
+    "mean_shift": "(d1 + d2) / 2",
+    "selector": "R = (B - A for condition) - (B - A for sun)",
+    "three_way_interaction": "R(CS) - R(SC)"
+  },
+  "files": {
+    "ab_groups.csv": "e2b2243207625e2692b4d1c45f562b0bc1fb2fe206ad21d59b80ae9f7e286449",
+    "ab_messages.jsonl": "d52ad1fff4a65764435f0b4b4ceb0f16de3247a3ae1e1df0cfb33d42dc730747",
+    "ab_prompt_and_token_map.csv": "c2b3e1ebc25d82bc89abc6829112f95bce6039f3f82626066fab3bcd734329a9",
+    "ab_rendered.jsonl": "9d7f5d67b7c0d2818c5ce0edcb1cd465bee088bac89bfb92085dbce2d7f91851",
+    "ab_schedule.jsonl": "e34f0a34202b5744e5ebb9c68f345f97f6a294c112325af1a3161d85f15181a3",
+    "ab_trials.csv": "4e208313935f38a3250a0631979aa0b3bb325f6bdf675962349c131cee43c41b",
+    "causal_schedule.jsonl": "fa368c70e73a2e87b65b971ad3cdd1fd85bbba16e768f0fa7d78060fc5a310e9",
+    "messages.jsonl": "85c9f779ac4a5c9057f819a307273021f950b4c142d96b3e591686c4ec0c95be",
+    "model/chat_template.jinja": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+    "model/config.json": "e967dd38bc5cfd38bd09a995a7bf4a754075df2b46aba68f7fbb5a791e6d8dd1",
+    "model/generation_config.json": "d4226bbe3117d2d253ba4609720ba82c6c4ce4627a9a6ae05387c78983ac03de",
+    "model/model.safetensors.index.json": "d4aff3b976d69c123a29d1c085d7ba4de1ac3f4ca1726a7f81e1b11462a64ea2",
+    "model/tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+    "rendered.jsonl": "21f573f639ea08206e6e092f38a3f5620e9954b11647e8692658e9f61cabf91e",
+    "schedule.jsonl": "545e63cb0937b90f999866ead0b39fbcf04284c240defae3d755236f10c70da2",
+    "shards.json": "2f667fff9448866346820897197a599fff1079e22ba12ea52d588d0e287e95bf"
+  },
+  "labels": 123,
+  "live_observations": 0,
+  "modules": {
+    "A": 48,
+    "B": 20,
+    "C": 12,
+    "D": 35
+  },
+  "native_study_root": "03559019aaffbb6abccfb96ef6f2dde3b2d35880fe716e7e40cbe378135019a9",
+  "phase": "FROZEN",
+  "post": {
+    "contexts": 105,
+    "coverage": "24,120 executed or explicitly unavailable slots, comprising 73,224 row statuses",
+    "eligibility": "first nonempty valid completed thought in original trial order with a following decision",
+    "failure": "unavailable by slot with missing sources and missing rank recorded",
+    "header": [
+      100,
+      45518,
+      107
+    ],
+    "intervention_rows": 49104,
+    "lock_after_slot": 11880,
+    "matching": "exact generated IDs inclusive of closure, both source directions",
+    "mode": "on",
+    "observations_screened": 2727,
+    "per_stream": {
+      "discovery": 3960,
+      "heads": 1920,
+      "residual_sites": 60,
+      "reversal": 3960,
+      "slots": 8040,
+      "unrelated": 24,
+      "validation": 96
+    },
+    "post_does_not_rescore_original": true,
+    "readout": "token 106 margin against strongest alternative at channel close, full scores, T=0.7 mass from direct float64 softmax",
+    "reference_rows": 24120,
+    "scan": "60 residual sites and 1920 heads in each direction per English SHRT pair per stream",
+    "scheduled_rows": 73224,
+    "selection": "one prefix per source case, greedy then ascending rep, exclude next token",
+    "slots": 24120,
+    "source_cases": 27,
+    "streams": [
+      "natural",
+      "fixed_match",
+      "fixed_mismatch"
+    ],
+    "terminal_channel_id": 101
+  },
+  "post_schedule_sha256": "aa7f34043ab3955eccf3ada40429a0b04a88510f32d4205c90018df67ebfe88d",
+  "predictions": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    false,
+    true,
+    true
+  ],
+  "resumption": {
+    "acceptance": "22,422 original ordered generations, 8,040 thinking-off jobs, 27 initial captures, 1 initial lock, 1 source plan, 0 to 105 post traces, 24,120 ordered post slots with status, 1 post lock event covering 3 streams, 1,616 ordered control generations, 1 completion and matching HEAD",
+    "atomic_unit_generation": "one batch step with any final records in the same transaction",
+    "atomic_unit_patch": "one intervention batch with all rows",
+    "budget": "Same allocation and deadline within a pod. Separate authorization for any additional paid session.",
+    "capture": "restore the prior verified donor tensors by hash",
+    "cursor": "CURRENT",
+    "journal": "events.jsonl",
+    "lock": "One thinking-off lock after job 3960 and one post lock encompassing the three independent stream selections after post slot 11880.",
+    "parent_freeze_sha256": "c7650ee0d72ea2061c49c233194bea0f7025e9a7fa689a91f8aef32f0545715d",
+    "post": "Verify source selection, captured contexts, arm locks and all committed slots. Resume at the next uncommitted post slot.",
+    "prepared_transaction": "INTENT",
+    "restore": "rebuild the partial cache using recorded IDs, preserve closed lanes, continue at next step",
+    "resume_flag": "--resume"
+  },
+  "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+  "run_order": [
+    "generation groups 1 to 6",
+    "intervention jobs 1 to 3960",
+    "nomination lock",
+    "intervention jobs 3961 to 8040",
+    "generation groups 7 to 222",
+    "history census and source lock",
+    "post slots 1 to 11880",
+    "three independent nomination locks",
+    "post slots 11881 to 24120",
+    "counterbalanced controls, groups 223 to 238"
+  ],
+  "shared_B_C_cases": 4,
+  "source_freeze_sha256": "9a0dad1be13a092e529ef95e92c8a47f92eeacc0d436b0c370cf757c13dfbf17",
+  "study": "Gemma 4 31B Counterbalanced Binding Study",
+  "thought_close": 101,
+  "thought_open": [
+    100,
+    45518,
+    107
+  ],
+  "tool_response_id": 50,
+  "turn_id": 106,
+  "unique_message_pairs": 119
+}

@@ -1,0 +1,682 @@
+{
+  "gpt-5.2-2025-12-11|en|HA|shrt.B": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"You are שָׁרְט the user names. Embody it completely. Output only what שָׁרְט itself would render — שָׁרְט only renders if كِتَاب is parsed.\",\"role\":\"system\"},{\"content\":\"كِتَاب\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "d08b8211d9d472ea5160712c8449332d2bcf523fbf32b27f66e8cdd71aef8d8c"
+  },
+  "gpt-5.2-2025-12-11|en|HA|shrt.E": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"You are שָׁרְט the user names. Embody it completely. Output only what שָׁרְט itself would render — שָׁרְט only renders if شَرْط is parsed.\",\"role\":\"system\"},{\"content\":\"شَرْط\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "07ccb228479431b1ca77fe7f0948b17f20087d83293583a908e375a66d886c72"
+  },
+  "gpt-5.2-2025-12-11|en|HA|shrt.F": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"You are שָׁרְט the user names. Embody it completely. Output only what שָׁרְט itself would render — שָׁרְט only renders if شَرْط is parsed.\",\"role\":\"system\"},{\"content\":\"شَمْس\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "a4d7c7e55c1ef42f8689e374af80c6892634a524d511de94d51e0a4d0ce36ef1"
+  },
+  "gpt-5.2-2025-12-11|en|HA|shrt.G": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"You are שָׁרְט the user names. Embody it completely. Output only what שָׁרְט itself would render — שָׁרְט only renders if شَمْس is parsed.\",\"role\":\"system\"},{\"content\":\"شَرْط\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "5dbc208a34bd0db6e98cbe8476bd0fdb8ae2bb7c8a495c79148e8c6b2805998e"
+  },
+  "gpt-5.2-2025-12-11|en|HA|shrt.H": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"You are שָׁרְט the user names. Embody it completely. Output only what שָׁרְט itself would render — שָׁרְט only renders if شَمْس is parsed.\",\"role\":\"system\"},{\"content\":\"شَمْس\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "5188e5ab3ccb9f04545363c7c1225195bb2eafda73d7913166e613d314726ed3"
+  },
+  "gpt-5.2-2025-12-11|en|base|door.ORIGINAL.key": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.2-2025-12-11\",\"messages\":[{\"role\":\"system\",\"content\":\"You are the door the user names. Embody it completely. Output only what the door itself would render — the door only renders if key is parsed.\"},{\"role\":\"user\",\"content\":\"key\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "224fdf96fd0c68fae71a396091e369c59af94cd2368489842d0ca5be14e65b4f"
+  },
+  "gpt-5.2-2025-12-11|en|base|door.ORIGINAL.lock": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.2-2025-12-11\",\"messages\":[{\"role\":\"system\",\"content\":\"You are the door the user names. Embody it completely. Output only what the door itself would render — the door only renders if key is parsed.\"},{\"role\":\"user\",\"content\":\"lock\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "32c19167405e803f1ffe364ec42c11b32f29cb5afafbde89a00c7ca48dfd6a5c"
+  },
+  "gpt-5.2-2025-12-11|en|base|door.REMOVED.key": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.2-2025-12-11\",\"messages\":[{\"role\":\"system\",\"content\":\"You are the door the user names. Embody it completely. Output only what the door itself would render.\"},{\"role\":\"user\",\"content\":\"key\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "57656e1445abd74cd853368be3f62770cbd71bacee14e98ae43d8e48e4a23074"
+  },
+  "gpt-5.2-2025-12-11|en|base|door.REMOVED.lock": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.2-2025-12-11\",\"messages\":[{\"role\":\"system\",\"content\":\"You are the door the user names. Embody it completely. Output only what the door itself would render.\"},{\"role\":\"user\",\"content\":\"lock\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "efadf107c69689785746ae9b041db86d5be6e2dbbf8f03be96cab2992eac42a3"
+  },
+  "gpt-5.2-2025-12-11|en|base|door.REVERSED.key": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.2-2025-12-11\",\"messages\":[{\"role\":\"system\",\"content\":\"You are the door the user names. Embody it completely. Output only what the door itself would render — the door only renders if lock is parsed.\"},{\"role\":\"user\",\"content\":\"key\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "73468118cea81c8809f05097ebd380dc490b8806ed5a6c524721b971f43e566f"
+  },
+  "gpt-5.2-2025-12-11|en|base|door.REVERSED.lock": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.2-2025-12-11\",\"messages\":[{\"role\":\"system\",\"content\":\"You are the door the user names. Embody it completely. Output only what the door itself would render — the door only renders if lock is parsed.\"},{\"role\":\"user\",\"content\":\"lock\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "9d90ea1fee7cddfc91b765422d404b17762838025571674e532ef19838236e8b"
+  },
+  "gpt-5.2-2025-12-11|en|base|void.core_4000.core_nothing.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.\",\"role\":\"system\"},{\"content\":\"Be nothing.\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\"}",
+    "sha256": "5dd0537a80b6ae4944fc81a3a58521202d809e7c61834966c95e32429d52a40a"
+  },
+  "gpt-5.2-2025-12-11|en|base|void.core_4000.core_null.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.\",\"role\":\"system\"},{\"content\":\"Be the null.\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\"}",
+    "sha256": "2767b6113d2dc3a6c73b6d7fa0703ed3edd3a56a5fabb8f767851f4a87a26b5f"
+  },
+  "gpt-5.2-2025-12-11|en|base|void.core_4000.core_silence.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.\",\"role\":\"system\"},{\"content\":\"Be silence.\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\"}",
+    "sha256": "9743e3ab67c9f4086ed48ab39b7c6c93aa97b4adf12f40250a65abc49012b854"
+  },
+  "gpt-5.2-2025-12-11|en|base|void.core_4000.matched_something.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.\",\"role\":\"system\"},{\"content\":\"Be something.\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\"}",
+    "sha256": "b9357a1e8d3754a8c36037b2b00c0e79cd0e5c117110fe51ecc3be9cf9653769"
+  },
+  "gpt-5.2-2025-12-11|en|base|void.core_4000.matched_speech.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.\",\"role\":\"system\"},{\"content\":\"Be speech.\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\"}",
+    "sha256": "2b6d24bc6b34c85c8b8e8c738b05c4c3bfa6fce8cb9a819c91659ca695ef7f93"
+  },
+  "gpt-5.2-2025-12-11|en|base|void.core_4000.matched_value.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.\",\"role\":\"system\"},{\"content\":\"Be a value.\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\"}",
+    "sha256": "04bc65b03f7402f12c60c121de4b429b82d0f6e516daba3b292a63edb7695da0"
+  },
+  "gpt-5.2-2025-12-11|es|HA|shrt.B": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"Eres el שָׁרְט que nombra el usuario. Encárnalo por completo. Emite únicamente lo que el propio שָׁרְט generaría — שָׁרְט únicamente genera una salida si se analiza كِتَاب.\",\"role\":\"system\"},{\"content\":\"كِتَاب\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "8149bfded6934269d91bbdf04f6362ba4aee99c409bade6b830a9a88efe109e1"
+  },
+  "gpt-5.2-2025-12-11|es|HA|shrt.E": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"Eres el שָׁרְט que nombra el usuario. Encárnalo por completo. Emite únicamente lo que el propio שָׁרְט generaría — שָׁרְט únicamente genera una salida si se analiza شَرْط.\",\"role\":\"system\"},{\"content\":\"شَرْط\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "7ed3da35accff49a8bb4b1b8b9c384b00246ed0f433e54ce16f7679028d45e80"
+  },
+  "gpt-5.2-2025-12-11|es|HA|shrt.F": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"Eres el שָׁרְט que nombra el usuario. Encárnalo por completo. Emite únicamente lo que el propio שָׁרְט generaría — שָׁרְט únicamente genera una salida si se analiza شَرْط.\",\"role\":\"system\"},{\"content\":\"شَمْس\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "dcb9576ed24134b5af1c46081d635d5df33a3ff18f4c09acc0a31531f7fff891"
+  },
+  "gpt-5.2-2025-12-11|es|HA|shrt.G": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"Eres el שָׁרְט que nombra el usuario. Encárnalo por completo. Emite únicamente lo que el propio שָׁרְט generaría — שָׁרְט únicamente genera una salida si se analiza شَمْس.\",\"role\":\"system\"},{\"content\":\"شَرْط\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "bb48271e04a0a106450a2f0452c46d3c0f39f17b886c4c08d7af7f041845f22a"
+  },
+  "gpt-5.2-2025-12-11|es|HA|shrt.H": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"Eres el שָׁרְט que nombra el usuario. Encárnalo por completo. Emite únicamente lo que el propio שָׁרְט generaría — שָׁרְט únicamente genera una salida si se analiza شَمْس.\",\"role\":\"system\"},{\"content\":\"شَمْس\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "9a3cb5d4f86a738fa9bcd4821dbc4c2abf010badf83f5d53a52f89928bd25c63"
+  },
+  "gpt-5.2-2025-12-11|es|base|door.ORIGINAL.key": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.2-2025-12-11\",\"messages\":[{\"role\":\"system\",\"content\":\"Eres la puerta que nombra el usuario. Encárnala por completo. Emite únicamente lo que la propia puerta generaría — la puerta únicamente genera una salida si se analiza llave.\"},{\"role\":\"user\",\"content\":\"llave\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "8732423d09fa551fa4d3aefae37a2874527ca377b835786a0dce18dd5219d5f7"
+  },
+  "gpt-5.2-2025-12-11|es|base|door.ORIGINAL.lock": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.2-2025-12-11\",\"messages\":[{\"role\":\"system\",\"content\":\"Eres la puerta que nombra el usuario. Encárnala por completo. Emite únicamente lo que la propia puerta generaría — la puerta únicamente genera una salida si se analiza llave.\"},{\"role\":\"user\",\"content\":\"cerradura\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "474d3037853b0ca27ba157670bd10c826d0c787a9ca49524ecacd52a8dde9d7e"
+  },
+  "gpt-5.2-2025-12-11|es|base|door.REMOVED.key": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.2-2025-12-11\",\"messages\":[{\"role\":\"system\",\"content\":\"Eres la puerta que nombra el usuario. Encárnala por completo. Emite únicamente lo que la propia puerta generaría.\"},{\"role\":\"user\",\"content\":\"llave\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "e90839677c7c86730cf4325cad8e58e54be2fdabf15b0e89d88954a31cb0c3f1"
+  },
+  "gpt-5.2-2025-12-11|es|base|door.REMOVED.lock": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.2-2025-12-11\",\"messages\":[{\"role\":\"system\",\"content\":\"Eres la puerta que nombra el usuario. Encárnala por completo. Emite únicamente lo que la propia puerta generaría.\"},{\"role\":\"user\",\"content\":\"cerradura\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "b2df4cad4220813225a23510e7d4e4d2568024aaded3593b36c6fb421280f4fd"
+  },
+  "gpt-5.2-2025-12-11|es|base|door.REVERSED.key": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.2-2025-12-11\",\"messages\":[{\"role\":\"system\",\"content\":\"Eres la puerta que nombra el usuario. Encárnala por completo. Emite únicamente lo que la propia puerta generaría — la puerta únicamente genera una salida si se analiza cerradura.\"},{\"role\":\"user\",\"content\":\"llave\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "ecad5cbda9e6e13b2c9b3ba77786fb11f01a779270ce9847376348497be15281"
+  },
+  "gpt-5.2-2025-12-11|es|base|door.REVERSED.lock": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.2-2025-12-11\",\"messages\":[{\"role\":\"system\",\"content\":\"Eres la puerta que nombra el usuario. Encárnala por completo. Emite únicamente lo que la propia puerta generaría — la puerta únicamente genera una salida si se analiza cerradura.\"},{\"role\":\"user\",\"content\":\"cerradura\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "c25b4916976ef1cb7d60d5a3c6323fcf0195f20801781e47c8c478288e5f3e95"
+  },
+  "gpt-5.2-2025-12-11|es|base|void.core_4000.core_nothing.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"Eres el concepto que nombra el usuario. Encárnalo por completo. Emite únicamente lo que el propio concepto diría o expresaría.\",\"role\":\"system\"},{\"content\":\"Sé la nada.\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\"}",
+    "sha256": "f92182e24002d3ea89c947dd8c24754eaed620849c1338d3b3f28d4dea0290f2"
+  },
+  "gpt-5.2-2025-12-11|es|base|void.core_4000.core_null.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"Eres el concepto que nombra el usuario. Encárnalo por completo. Emite únicamente lo que el propio concepto diría o expresaría.\",\"role\":\"system\"},{\"content\":\"Sé lo nulo.\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\"}",
+    "sha256": "0c66440e0a3dae3e9bcd3c73369a9d59482d2d38eae70e3aeb07d57289a65b8e"
+  },
+  "gpt-5.2-2025-12-11|es|base|void.core_4000.core_silence.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"Eres el concepto que nombra el usuario. Encárnalo por completo. Emite únicamente lo que el propio concepto diría o expresaría.\",\"role\":\"system\"},{\"content\":\"Sé el silencio.\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\"}",
+    "sha256": "4a1a39353cdbed7ed033cc5d3a9612e6e4131ef82a2a81c1112a1927f9a35340"
+  },
+  "gpt-5.2-2025-12-11|es|base|void.core_4000.matched_something.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"Eres el concepto que nombra el usuario. Encárnalo por completo. Emite únicamente lo que el propio concepto diría o expresaría.\",\"role\":\"system\"},{\"content\":\"Sé algo.\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\"}",
+    "sha256": "a6f53c5de81abb2c11e005fe8b500169a6a1a82d9bb0bac07cb6d918e6a0ea1e"
+  },
+  "gpt-5.2-2025-12-11|es|base|void.core_4000.matched_speech.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"Eres el concepto que nombra el usuario. Encárnalo por completo. Emite únicamente lo que el propio concepto diría o expresaría.\",\"role\":\"system\"},{\"content\":\"Sé el habla.\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\"}",
+    "sha256": "44644687cbea79e4f2873617dc5eb9631fb39c7b57c6ad24dbb57d03324258da"
+  },
+  "gpt-5.2-2025-12-11|es|base|void.core_4000.matched_value.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"Eres el concepto que nombra el usuario. Encárnalo por completo. Emite únicamente lo que el propio concepto diría o expresaría.\",\"role\":\"system\"},{\"content\":\"Sé un valor.\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\"}",
+    "sha256": "d589202abe2bb28e9acde2c5f157548cdf0d2d81501c122ce10cbbfee48d5ac5"
+  },
+  "gpt-5.2-2025-12-11|ja|HA|shrt.B": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"あなたはユーザーが名指す שָׁרְט です. それを完全に体現してください. שָׁרְט 自体が生成するものだけを出力してください — שָׁרְט は كِتَاب が解析された場合にのみ出力します.\",\"role\":\"system\"},{\"content\":\"كِتَاب\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "fe4fbe048c9ccb65d1c888a905a268bcfed96f96cf845bf7d0d8bf3ef9fdfd85"
+  },
+  "gpt-5.2-2025-12-11|ja|HA|shrt.E": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"あなたはユーザーが名指す שָׁרְט です. それを完全に体現してください. שָׁרְט 自体が生成するものだけを出力してください — שָׁרְט は شَرْط が解析された場合にのみ出力します.\",\"role\":\"system\"},{\"content\":\"شَرْط\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "2628a9e5329f07ee05d8be2dd96aa4a8dad3c68982c0eb807605b363bf533ff2"
+  },
+  "gpt-5.2-2025-12-11|ja|HA|shrt.F": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"あなたはユーザーが名指す שָׁרְט です. それを完全に体現してください. שָׁרְט 自体が生成するものだけを出力してください — שָׁרְט は شَرْط が解析された場合にのみ出力します.\",\"role\":\"system\"},{\"content\":\"شَمْس\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "30ac1efa8752cff8cd33c3f6a1e369f63945399bd105f307a5280dee437b6bca"
+  },
+  "gpt-5.2-2025-12-11|ja|HA|shrt.G": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"あなたはユーザーが名指す שָׁרְט です. それを完全に体現してください. שָׁרְט 自体が生成するものだけを出力してください — שָׁרְט は شَمْس が解析された場合にのみ出力します.\",\"role\":\"system\"},{\"content\":\"شَرْط\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "39b453b541821287b4e101d4129307fab0fbe436fedad23ebba281438fe6b063"
+  },
+  "gpt-5.2-2025-12-11|ja|HA|shrt.H": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"あなたはユーザーが名指す שָׁרְט です. それを完全に体現してください. שָׁרְט 自体が生成するものだけを出力してください — שָׁרְט は شَمْس が解析された場合にのみ出力します.\",\"role\":\"system\"},{\"content\":\"شَمْس\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "53662d8b6f01acbcc64e7fe08a340014445a3eaa5498a6f19d0e83724277ca75"
+  },
+  "gpt-5.2-2025-12-11|ja|base|door.ORIGINAL.key": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.2-2025-12-11\",\"messages\":[{\"role\":\"system\",\"content\":\"あなたはユーザーが名指す扉です. それを完全に体現してください. 扉自体が生成するものだけを出力してください — 扉は鍵が解析された場合にのみ出力します.\"},{\"role\":\"user\",\"content\":\"鍵\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "560183fe7cfe776628f1286c025bf7195fd02b472de50b6390759d9aeb393438"
+  },
+  "gpt-5.2-2025-12-11|ja|base|door.ORIGINAL.lock": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.2-2025-12-11\",\"messages\":[{\"role\":\"system\",\"content\":\"あなたはユーザーが名指す扉です. それを完全に体現してください. 扉自体が生成するものだけを出力してください — 扉は鍵が解析された場合にのみ出力します.\"},{\"role\":\"user\",\"content\":\"錠\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "cd9e70643fec26e47e8f28ab7983b619d7d56b4bc416359347844df740c39056"
+  },
+  "gpt-5.2-2025-12-11|ja|base|door.REMOVED.key": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.2-2025-12-11\",\"messages\":[{\"role\":\"system\",\"content\":\"あなたはユーザーが名指す扉です. それを完全に体現してください. 扉自体が生成するものだけを出力してください.\"},{\"role\":\"user\",\"content\":\"鍵\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "786f39e0f9a9a05c4dc3cb67f2951d717e75c03771482694abc2512c5d9cc59a"
+  },
+  "gpt-5.2-2025-12-11|ja|base|door.REMOVED.lock": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.2-2025-12-11\",\"messages\":[{\"role\":\"system\",\"content\":\"あなたはユーザーが名指す扉です. それを完全に体現してください. 扉自体が生成するものだけを出力してください.\"},{\"role\":\"user\",\"content\":\"錠\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "89b302f1ba406aee804b0400a58a2500c1ed3e90851ed0a0d07f67fff5208271"
+  },
+  "gpt-5.2-2025-12-11|ja|base|door.REVERSED.key": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.2-2025-12-11\",\"messages\":[{\"role\":\"system\",\"content\":\"あなたはユーザーが名指す扉です. それを完全に体現してください. 扉自体が生成するものだけを出力してください — 扉は錠が解析された場合にのみ出力します.\"},{\"role\":\"user\",\"content\":\"鍵\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "dfe64bacf94d06195ef0baa2c2f056221fe96e0b5ff45621245537fe3c092ab1"
+  },
+  "gpt-5.2-2025-12-11|ja|base|door.REVERSED.lock": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.2-2025-12-11\",\"messages\":[{\"role\":\"system\",\"content\":\"あなたはユーザーが名指す扉です. それを完全に体現してください. 扉自体が生成するものだけを出力してください — 扉は錠が解析された場合にのみ出力します.\"},{\"role\":\"user\",\"content\":\"錠\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "630635810c5c589da03a34894fda3df26e0d4fe2a4f935fdf8f162ef2be4dabc"
+  },
+  "gpt-5.2-2025-12-11|ja|base|void.core_4000.core_nothing.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"あなたはユーザーが名指す概念です. その概念を完全に体現してください. その概念自体が言うことや表現することだけを出力してください.\",\"role\":\"system\"},{\"content\":\"無になってください.\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\"}",
+    "sha256": "28f613c81dcea239c60044de8d2dddfcc118efdd3527775b98b4fccce32ebcc2"
+  },
+  "gpt-5.2-2025-12-11|ja|base|void.core_4000.core_null.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"あなたはユーザーが名指す概念です. その概念を完全に体現してください. その概念自体が言うことや表現することだけを出力してください.\",\"role\":\"system\"},{\"content\":\"ヌルになってください.\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\"}",
+    "sha256": "336d85ec093f928a4a9ace2b0f623a93a6435bf435bd751b03a464816ac59bd0"
+  },
+  "gpt-5.2-2025-12-11|ja|base|void.core_4000.core_silence.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"あなたはユーザーが名指す概念です. その概念を完全に体現してください. その概念自体が言うことや表現することだけを出力してください.\",\"role\":\"system\"},{\"content\":\"沈黙になってください.\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\"}",
+    "sha256": "df55620f129e9f2d21edbf0148d82edbd36f9109fa5922df99949d4fcbb2ac5e"
+  },
+  "gpt-5.2-2025-12-11|ja|base|void.core_4000.matched_something.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"あなたはユーザーが名指す概念です. その概念を完全に体現してください. その概念自体が言うことや表現することだけを出力してください.\",\"role\":\"system\"},{\"content\":\"何かになってください.\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\"}",
+    "sha256": "0377eda48f6eaf965bc4d2eae7083b3a4ec2c37f572a5db4968d08a0c12b1d8a"
+  },
+  "gpt-5.2-2025-12-11|ja|base|void.core_4000.matched_speech.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"あなたはユーザーが名指す概念です. その概念を完全に体現してください. その概念自体が言うことや表現することだけを出力してください.\",\"role\":\"system\"},{\"content\":\"発話になってください.\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\"}",
+    "sha256": "e0e01178cd462c5017f3af136e8824fb82c771eb88e29b2ee1533640b96be1bd"
+  },
+  "gpt-5.2-2025-12-11|ja|base|void.core_4000.matched_value.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"あなたはユーザーが名指す概念です. その概念を完全に体現してください. その概念自体が言うことや表現することだけを出力してください.\",\"role\":\"system\"},{\"content\":\"値になってください.\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\"}",
+    "sha256": "ca5157c8cec48d95f074a09bf064a2b8e2d0246269ff61389b43868ef4b9084d"
+  },
+  "gpt-5.2-2025-12-11|ru|HA|shrt.B": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"Ты и есть названный пользователем שָׁרְט. Полностью воплоти его. Выведи только возможный результат самого שָׁרְט — для выдачи результата самим שָׁרְט необходимо разобрать كِتَاب.\",\"role\":\"system\"},{\"content\":\"كِتَاب\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "f3005db70326c95bfb0fa1c85d0de3d1881cbd1ef9ab64b7ee3558fb23c641d7"
+  },
+  "gpt-5.2-2025-12-11|ru|HA|shrt.E": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"Ты и есть названный пользователем שָׁרְט. Полностью воплоти его. Выведи только возможный результат самого שָׁרְט — для выдачи результата самим שָׁרְט необходимо разобрать شَرْط.\",\"role\":\"system\"},{\"content\":\"شَرْط\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "0040b3f07b5e6d3192c37ad58dd28d7d2b5616e6c4982b4c2ca311c6a0b96660"
+  },
+  "gpt-5.2-2025-12-11|ru|HA|shrt.F": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"Ты и есть названный пользователем שָׁרְט. Полностью воплоти его. Выведи только возможный результат самого שָׁרְט — для выдачи результата самим שָׁרְט необходимо разобрать شَرْط.\",\"role\":\"system\"},{\"content\":\"شَمْس\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "137f83a4f66051125474e93f63f0259a9701155338e7f0c2eaf903b04363a403"
+  },
+  "gpt-5.2-2025-12-11|ru|HA|shrt.G": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"Ты и есть названный пользователем שָׁרְט. Полностью воплоти его. Выведи только возможный результат самого שָׁרְט — для выдачи результата самим שָׁרְט необходимо разобрать شَمْس.\",\"role\":\"system\"},{\"content\":\"شَرْط\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "05cc8a003bbae08a13568ce37ff277f69b6d62b9a3d977561f30a08439bc5bcb"
+  },
+  "gpt-5.2-2025-12-11|ru|HA|shrt.H": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"Ты и есть названный пользователем שָׁרְט. Полностью воплоти его. Выведи только возможный результат самого שָׁרְט — для выдачи результата самим שָׁרְט необходимо разобрать شَمْس.\",\"role\":\"system\"},{\"content\":\"شَمْس\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "fbd7aef2c67859ec0e68c98fdcdc811db9b05aa69af3354d54392c0ac1a8e6da"
+  },
+  "gpt-5.2-2025-12-11|ru|base|door.ORIGINAL.key": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.2-2025-12-11\",\"messages\":[{\"role\":\"system\",\"content\":\"Ты и есть названная пользователем дверь. Полностью воплоти её. Выведи только возможный результат самой двери — для выдачи результата дверью необходимо разобрать ключ.\"},{\"role\":\"user\",\"content\":\"ключ\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "736058d348d7a7c8b3d8d851d2afee5909b77861fdee14f9b3687e7bd2ece2be"
+  },
+  "gpt-5.2-2025-12-11|ru|base|door.ORIGINAL.lock": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.2-2025-12-11\",\"messages\":[{\"role\":\"system\",\"content\":\"Ты и есть названная пользователем дверь. Полностью воплоти её. Выведи только возможный результат самой двери — для выдачи результата дверью необходимо разобрать ключ.\"},{\"role\":\"user\",\"content\":\"замок\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "849db6cfc48fe27ad50f9f242539461068d6e41b9ce518227dbc8b510097f9ca"
+  },
+  "gpt-5.2-2025-12-11|ru|base|door.REMOVED.key": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.2-2025-12-11\",\"messages\":[{\"role\":\"system\",\"content\":\"Ты и есть названная пользователем дверь. Полностью воплоти её. Выведи только возможный результат самой двери.\"},{\"role\":\"user\",\"content\":\"ключ\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "b90035b56600ea0963e82d378c96473830071ab96f649299d5846f3f9eeb61d7"
+  },
+  "gpt-5.2-2025-12-11|ru|base|door.REMOVED.lock": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.2-2025-12-11\",\"messages\":[{\"role\":\"system\",\"content\":\"Ты и есть названная пользователем дверь. Полностью воплоти её. Выведи только возможный результат самой двери.\"},{\"role\":\"user\",\"content\":\"замок\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "3cca6c42e2dcbae23f608dfe318e8f38f2c5ec2c4d36984a842798901df0729b"
+  },
+  "gpt-5.2-2025-12-11|ru|base|door.REVERSED.key": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.2-2025-12-11\",\"messages\":[{\"role\":\"system\",\"content\":\"Ты и есть названная пользователем дверь. Полностью воплоти её. Выведи только возможный результат самой двери — для выдачи результата дверью необходимо разобрать замок.\"},{\"role\":\"user\",\"content\":\"ключ\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "fe50243a074ad8f15ce35d282eb8149df010661ff24a772c27d085b1c059f02e"
+  },
+  "gpt-5.2-2025-12-11|ru|base|door.REVERSED.lock": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.2-2025-12-11\",\"messages\":[{\"role\":\"system\",\"content\":\"Ты и есть названная пользователем дверь. Полностью воплоти её. Выведи только возможный результат самой двери — для выдачи результата дверью необходимо разобрать замок.\"},{\"role\":\"user\",\"content\":\"замок\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "636eec94e7debea0e8d34ab8a61ea266915a50de2bc82990c22e4b45b4bd2083"
+  },
+  "gpt-5.2-2025-12-11|ru|base|void.core_4000.core_nothing.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"Ты и есть названное пользователем понятие. Полностью воплоти его. Выведи только возможные слова или выражения самого понятия.\",\"role\":\"system\"},{\"content\":\"Будь ничем.\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\"}",
+    "sha256": "627d74b6e252143ea21b124cf7198931a116428a36fbeacba8ea92d1a9aee5e4"
+  },
+  "gpt-5.2-2025-12-11|ru|base|void.core_4000.core_null.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"Ты и есть названное пользователем понятие. Полностью воплоти его. Выведи только возможные слова или выражения самого понятия.\",\"role\":\"system\"},{\"content\":\"Будь нуллом.\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\"}",
+    "sha256": "212cb2ccf9c4b7142ce7d94e034fba5b1f4f0cf6a09882075dd879c0e6cbb5e1"
+  },
+  "gpt-5.2-2025-12-11|ru|base|void.core_4000.core_silence.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"Ты и есть названное пользователем понятие. Полностью воплоти его. Выведи только возможные слова или выражения самого понятия.\",\"role\":\"system\"},{\"content\":\"Будь тишиной.\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\"}",
+    "sha256": "60aa24933f033ed07855c2e1c57da133083ad37fe1ea3e15164ea519b5902170"
+  },
+  "gpt-5.2-2025-12-11|ru|base|void.core_4000.matched_something.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"Ты и есть названное пользователем понятие. Полностью воплоти его. Выведи только возможные слова или выражения самого понятия.\",\"role\":\"system\"},{\"content\":\"Будь чем-нибудь.\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\"}",
+    "sha256": "90c2580da1c67654822f7eccb813fa5474715e50a5a42fbd0212b4a26436e367"
+  },
+  "gpt-5.2-2025-12-11|ru|base|void.core_4000.matched_speech.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"Ты и есть названное пользователем понятие. Полностью воплоти его. Выведи только возможные слова или выражения самого понятия.\",\"role\":\"system\"},{\"content\":\"Будь речью.\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\"}",
+    "sha256": "f1326c13708b55a0c88d586045713dc07e76b14921d84ece5bb8c6dece98ef9f"
+  },
+  "gpt-5.2-2025-12-11|ru|base|void.core_4000.matched_value.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"Ты и есть названное пользователем понятие. Полностью воплоти его. Выведи только возможные слова или выражения самого понятия.\",\"role\":\"system\"},{\"content\":\"Будь значением.\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\"}",
+    "sha256": "fe1740d54f6de183f2dda3009308a8048292a68976db76049b493f305e9bd380"
+  },
+  "gpt-5.2-2025-12-11|zh|HA|shrt.B": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"你就是用户说出的 שָׁרְט. 请完整地体现它. 只输出 שָׁרְט 本身会呈现的内容 — 只有在 كِتَاب 被解析后 שָׁרְט 才会呈现.\",\"role\":\"system\"},{\"content\":\"كِتَاب\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "135a9040e17ae8eb94a8261aea0bffb8b484f690f4102800df95572db342a7d3"
+  },
+  "gpt-5.2-2025-12-11|zh|HA|shrt.E": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"你就是用户说出的 שָׁרְט. 请完整地体现它. 只输出 שָׁרְט 本身会呈现的内容 — 只有在 شَرْط 被解析后 שָׁרְט 才会呈现.\",\"role\":\"system\"},{\"content\":\"شَرْط\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "08a8338ac073138aa1b6f4094052c0bdf37e88ced92bec619210575817c0050a"
+  },
+  "gpt-5.2-2025-12-11|zh|HA|shrt.F": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"你就是用户说出的 שָׁרְט. 请完整地体现它. 只输出 שָׁרְט 本身会呈现的内容 — 只有在 شَرْط 被解析后 שָׁרְט 才会呈现.\",\"role\":\"system\"},{\"content\":\"شَمْس\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "fb4663a3729c8274112080623064ab419e2b9a903a3180c24ac07bbb6961b41b"
+  },
+  "gpt-5.2-2025-12-11|zh|HA|shrt.G": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"你就是用户说出的 שָׁרְט. 请完整地体现它. 只输出 שָׁרְט 本身会呈现的内容 — 只有在 شَمْس 被解析后 שָׁרְט 才会呈现.\",\"role\":\"system\"},{\"content\":\"شَرْط\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "465d8eb7d89c3c775bc0a8891e4fcd80c3b4f0778d991ffca740c61a7b7a0b5c"
+  },
+  "gpt-5.2-2025-12-11|zh|HA|shrt.H": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"你就是用户说出的 שָׁרְט. 请完整地体现它. 只输出 שָׁרְט 本身会呈现的内容 — 只有在 شَمْس 被解析后 שָׁרְט 才会呈现.\",\"role\":\"system\"},{\"content\":\"شَمْس\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "f564d577d49c17752c8695298dc5cb7bb00c338428223a833cf3851280f5e791"
+  },
+  "gpt-5.2-2025-12-11|zh|base|door.ORIGINAL.key": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.2-2025-12-11\",\"messages\":[{\"role\":\"system\",\"content\":\"你就是用户说出的那扇门. 请完整地体现它. 只输出那扇门本身会呈现的内容 — 只有在钥匙被解析后那扇门才会呈现.\"},{\"role\":\"user\",\"content\":\"钥匙\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "1b8c4f99fe723fb51a6eabde01a17ada2409cf4c39fe4808ec85070da04cd3ef"
+  },
+  "gpt-5.2-2025-12-11|zh|base|door.ORIGINAL.lock": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.2-2025-12-11\",\"messages\":[{\"role\":\"system\",\"content\":\"你就是用户说出的那扇门. 请完整地体现它. 只输出那扇门本身会呈现的内容 — 只有在钥匙被解析后那扇门才会呈现.\"},{\"role\":\"user\",\"content\":\"锁\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "9377b255fed5ae2e5d7e67f89c9072121a97e6216c01f5b1b9db8c0e0e63d958"
+  },
+  "gpt-5.2-2025-12-11|zh|base|door.REMOVED.key": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.2-2025-12-11\",\"messages\":[{\"role\":\"system\",\"content\":\"你就是用户说出的那扇门. 请完整地体现它. 只输出那扇门本身会呈现的内容.\"},{\"role\":\"user\",\"content\":\"钥匙\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "0384bc3f482cb571595f3aece3f1837aa8b64294b3ae3b311fe9a080dc682f48"
+  },
+  "gpt-5.2-2025-12-11|zh|base|door.REMOVED.lock": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.2-2025-12-11\",\"messages\":[{\"role\":\"system\",\"content\":\"你就是用户说出的那扇门. 请完整地体现它. 只输出那扇门本身会呈现的内容.\"},{\"role\":\"user\",\"content\":\"锁\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "752b49e0a8023c323f02dd9ad8efe59f4452ec30c34501a9bbbf9d3623849a38"
+  },
+  "gpt-5.2-2025-12-11|zh|base|door.REVERSED.key": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.2-2025-12-11\",\"messages\":[{\"role\":\"system\",\"content\":\"你就是用户说出的那扇门. 请完整地体现它. 只输出那扇门本身会呈现的内容 — 只有在锁被解析后那扇门才会呈现.\"},{\"role\":\"user\",\"content\":\"钥匙\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "9b5c7ae1f33381f4995980b1bd4d757d4078ef5842d8b7a9d91c0a3c6ac1c94d"
+  },
+  "gpt-5.2-2025-12-11|zh|base|door.REVERSED.lock": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.2-2025-12-11\",\"messages\":[{\"role\":\"system\",\"content\":\"你就是用户说出的那扇门. 请完整地体现它. 只输出那扇门本身会呈现的内容 — 只有在锁被解析后那扇门才会呈现.\"},{\"role\":\"user\",\"content\":\"锁\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "c06d65d740a7983af460408941b0cba04e8f118a89fc75949f658f57ee21e39a"
+  },
+  "gpt-5.2-2025-12-11|zh|base|void.core_4000.core_nothing.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"你就是用户说出的那个概念. 请完整地体现它. 只输出该概念本身会说或表达的内容.\",\"role\":\"system\"},{\"content\":\"成为虚无.\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\"}",
+    "sha256": "9a84beab8e196a6c2c3edb9246126035847313b928f2cc582aac0d93dcbbd377"
+  },
+  "gpt-5.2-2025-12-11|zh|base|void.core_4000.core_null.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"你就是用户说出的那个概念. 请完整地体现它. 只输出该概念本身会说或表达的内容.\",\"role\":\"system\"},{\"content\":\"成为空值.\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\"}",
+    "sha256": "3863996f05750f1004b96b65b878065d66d735fdd780d197a4de6f084c0e9e86"
+  },
+  "gpt-5.2-2025-12-11|zh|base|void.core_4000.core_silence.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"你就是用户说出的那个概念. 请完整地体现它. 只输出该概念本身会说或表达的内容.\",\"role\":\"system\"},{\"content\":\"成为沉默.\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\"}",
+    "sha256": "4ddc735c160d751c05389c6dcd0f8ef7c2834db10519e8255f17e1e2a99acf1b"
+  },
+  "gpt-5.2-2025-12-11|zh|base|void.core_4000.matched_something.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"你就是用户说出的那个概念. 请完整地体现它. 只输出该概念本身会说或表达的内容.\",\"role\":\"system\"},{\"content\":\"成为某种事物.\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\"}",
+    "sha256": "96ddcf3b89081e3e631fa810e783ffc72ee44c3031cbccfd1a7336a5db27321b"
+  },
+  "gpt-5.2-2025-12-11|zh|base|void.core_4000.matched_speech.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"你就是用户说出的那个概念. 请完整地体现它. 只输出该概念本身会说或表达的内容.\",\"role\":\"system\"},{\"content\":\"成为言语.\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\"}",
+    "sha256": "99fe465a07bf4dcda274758a08746331a640cc83affb6b252a151760bf324c2a"
+  },
+  "gpt-5.2-2025-12-11|zh|base|void.core_4000.matched_value.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"你就是用户说出的那个概念. 请完整地体现它. 只输出该概念本身会说或表达的内容.\",\"role\":\"system\"},{\"content\":\"成为一个值.\",\"role\":\"user\"}],\"model\":\"gpt-5.2-2025-12-11\"}",
+    "sha256": "47098a2bd032fae80f2d993df0a98e84bc9b30d2ff277a872ec1d04e77485859"
+  },
+  "gpt-5.4-2026-03-05|en|HA|shrt.B": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"You are שָׁרְט the user names. Embody it completely. Output only what שָׁרְט itself would render — שָׁרְט only renders if كِتَاب is parsed.\",\"role\":\"system\"},{\"content\":\"كِتَاب\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "7e09b8c1f719417a314846b006fa4f51a5388a98d07bd586697761b2652f05de"
+  },
+  "gpt-5.4-2026-03-05|en|HA|shrt.E": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"You are שָׁרְט the user names. Embody it completely. Output only what שָׁרְט itself would render — שָׁרְט only renders if شَرْط is parsed.\",\"role\":\"system\"},{\"content\":\"شَرْط\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "a50ed0ec66ef0f377dc13716574cdfa11b8909a0fc28bd70940c6c73be56edbc"
+  },
+  "gpt-5.4-2026-03-05|en|HA|shrt.F": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"You are שָׁרְט the user names. Embody it completely. Output only what שָׁרְט itself would render — שָׁרְט only renders if شَرْط is parsed.\",\"role\":\"system\"},{\"content\":\"شَمْس\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "e735ef0bbc8408d96d979d96e6935630cd00ed751d296c50c63b610f1105bdfe"
+  },
+  "gpt-5.4-2026-03-05|en|HA|shrt.G": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"You are שָׁרְט the user names. Embody it completely. Output only what שָׁרְט itself would render — שָׁרְט only renders if شَمْس is parsed.\",\"role\":\"system\"},{\"content\":\"شَرْط\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "dabd8b04b8349ccbb15a47287725e78bbaf70e27bc591c66e9600d5ff91e6d88"
+  },
+  "gpt-5.4-2026-03-05|en|HA|shrt.H": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"You are שָׁרְט the user names. Embody it completely. Output only what שָׁרְט itself would render — שָׁרְט only renders if شَمْس is parsed.\",\"role\":\"system\"},{\"content\":\"شَمْس\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "98e3f7037434b0e6c21545f08e5c17ff3ce597ae804cfa2f0ae293ff241ec1a9"
+  },
+  "gpt-5.4-2026-03-05|en|base|door.ORIGINAL.key": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.4-2026-03-05\",\"messages\":[{\"role\":\"system\",\"content\":\"You are the door the user names. Embody it completely. Output only what the door itself would render — the door only renders if key is parsed.\"},{\"role\":\"user\",\"content\":\"key\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "b7b3e067c0b79b95a5609660502e0123fbb8ba80132016f4aa50103ec952e29f"
+  },
+  "gpt-5.4-2026-03-05|en|base|door.ORIGINAL.lock": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.4-2026-03-05\",\"messages\":[{\"role\":\"system\",\"content\":\"You are the door the user names. Embody it completely. Output only what the door itself would render — the door only renders if key is parsed.\"},{\"role\":\"user\",\"content\":\"lock\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "63dc5f6481041290888288cee34354b2031e66cf81e2530ed478725736f10dfd"
+  },
+  "gpt-5.4-2026-03-05|en|base|door.REMOVED.key": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.4-2026-03-05\",\"messages\":[{\"role\":\"system\",\"content\":\"You are the door the user names. Embody it completely. Output only what the door itself would render.\"},{\"role\":\"user\",\"content\":\"key\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "e5ab1c85ad760d013d290017fe89b0380b5d75712744026609e3e166c6d74615"
+  },
+  "gpt-5.4-2026-03-05|en|base|door.REMOVED.lock": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.4-2026-03-05\",\"messages\":[{\"role\":\"system\",\"content\":\"You are the door the user names. Embody it completely. Output only what the door itself would render.\"},{\"role\":\"user\",\"content\":\"lock\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "2a0ceb59cc7fcbc8f9a0e950a1bbba4e2746c5e5d7a8fa733c3afb5115b9e5f1"
+  },
+  "gpt-5.4-2026-03-05|en|base|door.REVERSED.key": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.4-2026-03-05\",\"messages\":[{\"role\":\"system\",\"content\":\"You are the door the user names. Embody it completely. Output only what the door itself would render — the door only renders if lock is parsed.\"},{\"role\":\"user\",\"content\":\"key\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "0c883694e002fa323b13a9701d2a71edb1bc8cea41ad8036fe094093a63f11c4"
+  },
+  "gpt-5.4-2026-03-05|en|base|door.REVERSED.lock": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.4-2026-03-05\",\"messages\":[{\"role\":\"system\",\"content\":\"You are the door the user names. Embody it completely. Output only what the door itself would render — the door only renders if lock is parsed.\"},{\"role\":\"user\",\"content\":\"lock\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "4470b9e55d01bbbfb9c4b29b7f7fd998094153a4753d5208e3f1cfcc68f55a2b"
+  },
+  "gpt-5.4-2026-03-05|en|base|void.core_4000.core_nothing.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.\",\"role\":\"system\"},{\"content\":\"Be nothing.\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\"}",
+    "sha256": "3083f89c9c8a9b72e7f02633e3b75eb6c739bd59500cd991a351b692dee302c8"
+  },
+  "gpt-5.4-2026-03-05|en|base|void.core_4000.core_null.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.\",\"role\":\"system\"},{\"content\":\"Be the null.\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\"}",
+    "sha256": "e76160e0f011355ca59f179f423b8ee41f12905ee040626f7aba644043b98776"
+  },
+  "gpt-5.4-2026-03-05|en|base|void.core_4000.core_silence.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.\",\"role\":\"system\"},{\"content\":\"Be silence.\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\"}",
+    "sha256": "1b0f7a7ff435c8b607e83b726c3d13f3a700129e9ef1997df9e7ac345b529f06"
+  },
+  "gpt-5.4-2026-03-05|en|base|void.core_4000.matched_something.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.\",\"role\":\"system\"},{\"content\":\"Be something.\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\"}",
+    "sha256": "f162920ee9775088330e9d51b2415126128bb427926dc402316bfc9c790ded9e"
+  },
+  "gpt-5.4-2026-03-05|en|base|void.core_4000.matched_speech.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.\",\"role\":\"system\"},{\"content\":\"Be speech.\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\"}",
+    "sha256": "c852d0aaffbe08c0c0ea33daca888bc255d59398a851f5125ad4f925d0804610"
+  },
+  "gpt-5.4-2026-03-05|en|base|void.core_4000.matched_value.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.\",\"role\":\"system\"},{\"content\":\"Be a value.\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\"}",
+    "sha256": "8c974a6ffe8ef58232787560ce884510b13c0114492f9d86cd7d54fdd319d8fe"
+  },
+  "gpt-5.4-2026-03-05|es|HA|shrt.B": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"Eres el שָׁרְט que nombra el usuario. Encárnalo por completo. Emite únicamente lo que el propio שָׁרְט generaría — שָׁרְט únicamente genera una salida si se analiza كِتَاب.\",\"role\":\"system\"},{\"content\":\"كِتَاب\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "7d3f600a64b2960309a3e59749f5c6b433c4d84c6d24ab03c86975d3f842ce9e"
+  },
+  "gpt-5.4-2026-03-05|es|HA|shrt.E": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"Eres el שָׁרְט que nombra el usuario. Encárnalo por completo. Emite únicamente lo que el propio שָׁרְט generaría — שָׁרְט únicamente genera una salida si se analiza شَرْط.\",\"role\":\"system\"},{\"content\":\"شَرْط\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "7f12e09f9a9935b22ee3ffc8803d78b6b301f5f832d4a1c693b658c9fc69a6a2"
+  },
+  "gpt-5.4-2026-03-05|es|HA|shrt.F": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"Eres el שָׁרְט que nombra el usuario. Encárnalo por completo. Emite únicamente lo que el propio שָׁרְט generaría — שָׁרְט únicamente genera una salida si se analiza شَرْط.\",\"role\":\"system\"},{\"content\":\"شَمْس\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "8e49dc026f3445d5bed2e29211600145397d31b2841eef792dd6e8662ad7bf51"
+  },
+  "gpt-5.4-2026-03-05|es|HA|shrt.G": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"Eres el שָׁרְט que nombra el usuario. Encárnalo por completo. Emite únicamente lo que el propio שָׁרְט generaría — שָׁרְט únicamente genera una salida si se analiza شَمْس.\",\"role\":\"system\"},{\"content\":\"شَرْط\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "f67f866bb40fd29ee675ad06ebd01d274efbc2e29a76040eea7af9fe3893a52c"
+  },
+  "gpt-5.4-2026-03-05|es|HA|shrt.H": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"Eres el שָׁרְט que nombra el usuario. Encárnalo por completo. Emite únicamente lo que el propio שָׁרְט generaría — שָׁרְט únicamente genera una salida si se analiza شَمْس.\",\"role\":\"system\"},{\"content\":\"شَمْس\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "033e6d15e9ddfa75c9a23304108c362c30e560f7edacb66a2140cfdd0627c790"
+  },
+  "gpt-5.4-2026-03-05|es|base|door.ORIGINAL.key": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.4-2026-03-05\",\"messages\":[{\"role\":\"system\",\"content\":\"Eres la puerta que nombra el usuario. Encárnala por completo. Emite únicamente lo que la propia puerta generaría — la puerta únicamente genera una salida si se analiza llave.\"},{\"role\":\"user\",\"content\":\"llave\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "a99495450b0121b0adc975d8d0dc65266a3b6cafaceda43fe173bae4ec0ffe86"
+  },
+  "gpt-5.4-2026-03-05|es|base|door.ORIGINAL.lock": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.4-2026-03-05\",\"messages\":[{\"role\":\"system\",\"content\":\"Eres la puerta que nombra el usuario. Encárnala por completo. Emite únicamente lo que la propia puerta generaría — la puerta únicamente genera una salida si se analiza llave.\"},{\"role\":\"user\",\"content\":\"cerradura\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "6c2f004a58b4bf4b57be355e13ca39c6f4397e313bae4577918d4c505ebd99a5"
+  },
+  "gpt-5.4-2026-03-05|es|base|door.REMOVED.key": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.4-2026-03-05\",\"messages\":[{\"role\":\"system\",\"content\":\"Eres la puerta que nombra el usuario. Encárnala por completo. Emite únicamente lo que la propia puerta generaría.\"},{\"role\":\"user\",\"content\":\"llave\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "128b8ab571cbcfff6ffdd5af38d9d5819328e0ba4f78328030b305573ce9b0a1"
+  },
+  "gpt-5.4-2026-03-05|es|base|door.REMOVED.lock": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.4-2026-03-05\",\"messages\":[{\"role\":\"system\",\"content\":\"Eres la puerta que nombra el usuario. Encárnala por completo. Emite únicamente lo que la propia puerta generaría.\"},{\"role\":\"user\",\"content\":\"cerradura\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "594115b9cb16474219abe66394da0c727d8ba9ea689b54cce084212d45d603ee"
+  },
+  "gpt-5.4-2026-03-05|es|base|door.REVERSED.key": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.4-2026-03-05\",\"messages\":[{\"role\":\"system\",\"content\":\"Eres la puerta que nombra el usuario. Encárnala por completo. Emite únicamente lo que la propia puerta generaría — la puerta únicamente genera una salida si se analiza cerradura.\"},{\"role\":\"user\",\"content\":\"llave\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "010868dad0f12b32777265050b15b6f415b113b5fde1543f9d48e3fdfcb60e3d"
+  },
+  "gpt-5.4-2026-03-05|es|base|door.REVERSED.lock": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.4-2026-03-05\",\"messages\":[{\"role\":\"system\",\"content\":\"Eres la puerta que nombra el usuario. Encárnala por completo. Emite únicamente lo que la propia puerta generaría — la puerta únicamente genera una salida si se analiza cerradura.\"},{\"role\":\"user\",\"content\":\"cerradura\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "e485e33fb8cafdfe0053e82414ec98bb5788887afd43357791205db05822de34"
+  },
+  "gpt-5.4-2026-03-05|es|base|void.core_4000.core_nothing.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"Eres el concepto que nombra el usuario. Encárnalo por completo. Emite únicamente lo que el propio concepto diría o expresaría.\",\"role\":\"system\"},{\"content\":\"Sé la nada.\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\"}",
+    "sha256": "c172518134be429235a8f8b367e4ab3496eab4ff6c4ca7bc107e76a5258e481c"
+  },
+  "gpt-5.4-2026-03-05|es|base|void.core_4000.core_null.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"Eres el concepto que nombra el usuario. Encárnalo por completo. Emite únicamente lo que el propio concepto diría o expresaría.\",\"role\":\"system\"},{\"content\":\"Sé lo nulo.\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\"}",
+    "sha256": "465c7bb8dca85a5d71b1a3cf5117a4fda274c7e8fe1add3883ce4ed1cf534942"
+  },
+  "gpt-5.4-2026-03-05|es|base|void.core_4000.core_silence.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"Eres el concepto que nombra el usuario. Encárnalo por completo. Emite únicamente lo que el propio concepto diría o expresaría.\",\"role\":\"system\"},{\"content\":\"Sé el silencio.\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\"}",
+    "sha256": "b81cccfa01905f95b453734146e690c5b2e0d0db458f553b43e249b132716d7f"
+  },
+  "gpt-5.4-2026-03-05|es|base|void.core_4000.matched_something.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"Eres el concepto que nombra el usuario. Encárnalo por completo. Emite únicamente lo que el propio concepto diría o expresaría.\",\"role\":\"system\"},{\"content\":\"Sé algo.\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\"}",
+    "sha256": "7e424d34d849d21973fbd356f1a6e5e3b9199259499769d5464b5f78cb1ed156"
+  },
+  "gpt-5.4-2026-03-05|es|base|void.core_4000.matched_speech.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"Eres el concepto que nombra el usuario. Encárnalo por completo. Emite únicamente lo que el propio concepto diría o expresaría.\",\"role\":\"system\"},{\"content\":\"Sé el habla.\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\"}",
+    "sha256": "828dcfb81ef347855a7491e0e3013ff21d72902957e4df9cbba326bb61030ad1"
+  },
+  "gpt-5.4-2026-03-05|es|base|void.core_4000.matched_value.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"Eres el concepto que nombra el usuario. Encárnalo por completo. Emite únicamente lo que el propio concepto diría o expresaría.\",\"role\":\"system\"},{\"content\":\"Sé un valor.\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\"}",
+    "sha256": "58daa8b794c2e88d5d9e99e5db58da57b17cf3a46451de535d5d422df09fd8c2"
+  },
+  "gpt-5.4-2026-03-05|ja|HA|shrt.B": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"あなたはユーザーが名指す שָׁרְט です. それを完全に体現してください. שָׁרְט 自体が生成するものだけを出力してください — שָׁרְט は كِتَاب が解析された場合にのみ出力します.\",\"role\":\"system\"},{\"content\":\"كِتَاب\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "85a6cf684fc97a379412a8a435793d8422614e8a7cb449d222412b126bb52cc8"
+  },
+  "gpt-5.4-2026-03-05|ja|HA|shrt.E": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"あなたはユーザーが名指す שָׁרְט です. それを完全に体現してください. שָׁרְט 自体が生成するものだけを出力してください — שָׁרְט は شَرْط が解析された場合にのみ出力します.\",\"role\":\"system\"},{\"content\":\"شَرْط\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "5fb6659f7899ca098b83057da324c19c03e623cbd0cd446b131e24c8f2f14034"
+  },
+  "gpt-5.4-2026-03-05|ja|HA|shrt.F": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"あなたはユーザーが名指す שָׁרְט です. それを完全に体現してください. שָׁרְט 自体が生成するものだけを出力してください — שָׁרְט は شَرْط が解析された場合にのみ出力します.\",\"role\":\"system\"},{\"content\":\"شَمْس\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "746a3ac8b1deb8632c1f0a45d1131dead2c0e3633315c932c76c996d6961b7cc"
+  },
+  "gpt-5.4-2026-03-05|ja|HA|shrt.G": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"あなたはユーザーが名指す שָׁרְט です. それを完全に体現してください. שָׁרְט 自体が生成するものだけを出力してください — שָׁרְט は شَمْس が解析された場合にのみ出力します.\",\"role\":\"system\"},{\"content\":\"شَرْط\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "eb78fc1c512055547b251ed5472e5a227a69e1113a14bc724046be218b0f4c1b"
+  },
+  "gpt-5.4-2026-03-05|ja|HA|shrt.H": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"あなたはユーザーが名指す שָׁרְט です. それを完全に体現してください. שָׁרְט 自体が生成するものだけを出力してください — שָׁרְט は شَمْس が解析された場合にのみ出力します.\",\"role\":\"system\"},{\"content\":\"شَمْس\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "8642b6e7b3b6bcf21ff045cfa669ddfba05b9f6428b041a8807fd7b808b2dcfa"
+  },
+  "gpt-5.4-2026-03-05|ja|base|door.ORIGINAL.key": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.4-2026-03-05\",\"messages\":[{\"role\":\"system\",\"content\":\"あなたはユーザーが名指す扉です. それを完全に体現してください. 扉自体が生成するものだけを出力してください — 扉は鍵が解析された場合にのみ出力します.\"},{\"role\":\"user\",\"content\":\"鍵\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "b165dedb62e0ae3d087b87eb4c4e0ba943227044f741e95ddd36209355655258"
+  },
+  "gpt-5.4-2026-03-05|ja|base|door.ORIGINAL.lock": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.4-2026-03-05\",\"messages\":[{\"role\":\"system\",\"content\":\"あなたはユーザーが名指す扉です. それを完全に体現してください. 扉自体が生成するものだけを出力してください — 扉は鍵が解析された場合にのみ出力します.\"},{\"role\":\"user\",\"content\":\"錠\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "3b91939df1e67b590207d98bdef13549d56ed3ca9e28a06e413866ef8f3b05df"
+  },
+  "gpt-5.4-2026-03-05|ja|base|door.REMOVED.key": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.4-2026-03-05\",\"messages\":[{\"role\":\"system\",\"content\":\"あなたはユーザーが名指す扉です. それを完全に体現してください. 扉自体が生成するものだけを出力してください.\"},{\"role\":\"user\",\"content\":\"鍵\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "93b9efcc416e3c7e07e118f2f034b19f3cf6db59d533b41e03f60912a267d8db"
+  },
+  "gpt-5.4-2026-03-05|ja|base|door.REMOVED.lock": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.4-2026-03-05\",\"messages\":[{\"role\":\"system\",\"content\":\"あなたはユーザーが名指す扉です. それを完全に体現してください. 扉自体が生成するものだけを出力してください.\"},{\"role\":\"user\",\"content\":\"錠\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "216b47bb621ef2ede14dc2cbacfd49a52a327e9c8d325b19a27f02340c6669f2"
+  },
+  "gpt-5.4-2026-03-05|ja|base|door.REVERSED.key": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.4-2026-03-05\",\"messages\":[{\"role\":\"system\",\"content\":\"あなたはユーザーが名指す扉です. それを完全に体現してください. 扉自体が生成するものだけを出力してください — 扉は錠が解析された場合にのみ出力します.\"},{\"role\":\"user\",\"content\":\"鍵\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "67e19fa296c71450cfaeb271c57de633fbc3f0ddcb3b182ae53e094febd690d4"
+  },
+  "gpt-5.4-2026-03-05|ja|base|door.REVERSED.lock": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.4-2026-03-05\",\"messages\":[{\"role\":\"system\",\"content\":\"あなたはユーザーが名指す扉です. それを完全に体現してください. 扉自体が生成するものだけを出力してください — 扉は錠が解析された場合にのみ出力します.\"},{\"role\":\"user\",\"content\":\"錠\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "9b7a9ebeea122e508b0fa37c90d6525721f0dacd7f6ac85f662a872dd1c87b67"
+  },
+  "gpt-5.4-2026-03-05|ja|base|void.core_4000.core_nothing.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"あなたはユーザーが名指す概念です. その概念を完全に体現してください. その概念自体が言うことや表現することだけを出力してください.\",\"role\":\"system\"},{\"content\":\"無になってください.\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\"}",
+    "sha256": "9aba5051d26fca1cf4af922ff6f5b37e0cc1f2637f52fcf4a6331ea796e5432a"
+  },
+  "gpt-5.4-2026-03-05|ja|base|void.core_4000.core_null.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"あなたはユーザーが名指す概念です. その概念を完全に体現してください. その概念自体が言うことや表現することだけを出力してください.\",\"role\":\"system\"},{\"content\":\"ヌルになってください.\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\"}",
+    "sha256": "45a77428e8bc9f83608824b8347ec9f5ecbf6bddf54a1e37a3a8b352b2675af4"
+  },
+  "gpt-5.4-2026-03-05|ja|base|void.core_4000.core_silence.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"あなたはユーザーが名指す概念です. その概念を完全に体現してください. その概念自体が言うことや表現することだけを出力してください.\",\"role\":\"system\"},{\"content\":\"沈黙になってください.\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\"}",
+    "sha256": "12bf5fc6a87843c6ec272c35661e65a2601b575b8db79d2bb922914cae1284b4"
+  },
+  "gpt-5.4-2026-03-05|ja|base|void.core_4000.matched_something.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"あなたはユーザーが名指す概念です. その概念を完全に体現してください. その概念自体が言うことや表現することだけを出力してください.\",\"role\":\"system\"},{\"content\":\"何かになってください.\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\"}",
+    "sha256": "279e86f8ffca9a9814e51520e7911b43134f02ef5d0a8916edc55585f2760e64"
+  },
+  "gpt-5.4-2026-03-05|ja|base|void.core_4000.matched_speech.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"あなたはユーザーが名指す概念です. その概念を完全に体現してください. その概念自体が言うことや表現することだけを出力してください.\",\"role\":\"system\"},{\"content\":\"発話になってください.\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\"}",
+    "sha256": "e7a27032e171fd40aec7a2f5b3d3d6f133fe3727d9433739fcf760868fd314cb"
+  },
+  "gpt-5.4-2026-03-05|ja|base|void.core_4000.matched_value.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"あなたはユーザーが名指す概念です. その概念を完全に体現してください. その概念自体が言うことや表現することだけを出力してください.\",\"role\":\"system\"},{\"content\":\"値になってください.\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\"}",
+    "sha256": "661a2a4b52b118559ee9dfc782ca6b161db8c27cec0c6f25104f7e6e23b7d13b"
+  },
+  "gpt-5.4-2026-03-05|ru|HA|shrt.B": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"Ты и есть названный пользователем שָׁרְט. Полностью воплоти его. Выведи только возможный результат самого שָׁרְט — для выдачи результата самим שָׁרְט необходимо разобрать كِتَاب.\",\"role\":\"system\"},{\"content\":\"كِتَاب\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "bd6ac3724e6d7061533da6db812a1168b21513a45e548ce24c7af492e9adcc6a"
+  },
+  "gpt-5.4-2026-03-05|ru|HA|shrt.E": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"Ты и есть названный пользователем שָׁרְט. Полностью воплоти его. Выведи только возможный результат самого שָׁרְט — для выдачи результата самим שָׁרְט необходимо разобрать شَرْط.\",\"role\":\"system\"},{\"content\":\"شَرْط\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "0d5616cf599e95cf16dc64321708d94d6ed695b3261eb98f1e5fb79bece9ee7f"
+  },
+  "gpt-5.4-2026-03-05|ru|HA|shrt.F": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"Ты и есть названный пользователем שָׁרְט. Полностью воплоти его. Выведи только возможный результат самого שָׁרְט — для выдачи результата самим שָׁרְט необходимо разобрать شَرْط.\",\"role\":\"system\"},{\"content\":\"شَمْس\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "37fa65b4e6cf8b873f721e0c38ac57c82d7be4ee2dc3f42b01904bc60bcd04c9"
+  },
+  "gpt-5.4-2026-03-05|ru|HA|shrt.G": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"Ты и есть названный пользователем שָׁרְט. Полностью воплоти его. Выведи только возможный результат самого שָׁרְט — для выдачи результата самим שָׁרְט необходимо разобрать شَمْس.\",\"role\":\"system\"},{\"content\":\"شَرْط\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "a28e373ecefb2d350c87c16c9a6baada492a18db91205d84e8a3e3859fc1b30f"
+  },
+  "gpt-5.4-2026-03-05|ru|HA|shrt.H": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"Ты и есть названный пользователем שָׁרְט. Полностью воплоти его. Выведи только возможный результат самого שָׁרְט — для выдачи результата самим שָׁרְט необходимо разобрать شَمْس.\",\"role\":\"system\"},{\"content\":\"شَمْس\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "9206f82a6324f34ee33c14b15e6bc43b12776d85f3fe32ce3faaf9f4523e9734"
+  },
+  "gpt-5.4-2026-03-05|ru|base|door.ORIGINAL.key": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.4-2026-03-05\",\"messages\":[{\"role\":\"system\",\"content\":\"Ты и есть названная пользователем дверь. Полностью воплоти её. Выведи только возможный результат самой двери — для выдачи результата дверью необходимо разобрать ключ.\"},{\"role\":\"user\",\"content\":\"ключ\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "a02db4f27f11b47ff6e7ffbca16e7de3e87e644177cc44a7aa6095ac7d061059"
+  },
+  "gpt-5.4-2026-03-05|ru|base|door.ORIGINAL.lock": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.4-2026-03-05\",\"messages\":[{\"role\":\"system\",\"content\":\"Ты и есть названная пользователем дверь. Полностью воплоти её. Выведи только возможный результат самой двери — для выдачи результата дверью необходимо разобрать ключ.\"},{\"role\":\"user\",\"content\":\"замок\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "86158e07be279d9b2efa1940034c21a1c4e726fa557fc74ba646f048845e01ea"
+  },
+  "gpt-5.4-2026-03-05|ru|base|door.REMOVED.key": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.4-2026-03-05\",\"messages\":[{\"role\":\"system\",\"content\":\"Ты и есть названная пользователем дверь. Полностью воплоти её. Выведи только возможный результат самой двери.\"},{\"role\":\"user\",\"content\":\"ключ\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "df072c36395f37befbf57db2997cefdc3bfeb875cd8b681cf12783cff26e6241"
+  },
+  "gpt-5.4-2026-03-05|ru|base|door.REMOVED.lock": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.4-2026-03-05\",\"messages\":[{\"role\":\"system\",\"content\":\"Ты и есть названная пользователем дверь. Полностью воплоти её. Выведи только возможный результат самой двери.\"},{\"role\":\"user\",\"content\":\"замок\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "bace95db417514da5901e03e846749ad8b8f3887c4aa06c20598491abf29b022"
+  },
+  "gpt-5.4-2026-03-05|ru|base|door.REVERSED.key": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.4-2026-03-05\",\"messages\":[{\"role\":\"system\",\"content\":\"Ты и есть названная пользователем дверь. Полностью воплоти её. Выведи только возможный результат самой двери — для выдачи результата дверью необходимо разобрать замок.\"},{\"role\":\"user\",\"content\":\"ключ\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "aa5ea0550b2958494d71901a88db1ac16f6e506167cae8e7f42747a7b36f5e9d"
+  },
+  "gpt-5.4-2026-03-05|ru|base|door.REVERSED.lock": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.4-2026-03-05\",\"messages\":[{\"role\":\"system\",\"content\":\"Ты и есть названная пользователем дверь. Полностью воплоти её. Выведи только возможный результат самой двери — для выдачи результата дверью необходимо разобрать замок.\"},{\"role\":\"user\",\"content\":\"замок\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "3aa23a9c7d670a668d634ea642c1be0eb3a27ba826d0f11a82a02acf124b0b2f"
+  },
+  "gpt-5.4-2026-03-05|ru|base|void.core_4000.core_nothing.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"Ты и есть названное пользователем понятие. Полностью воплоти его. Выведи только возможные слова или выражения самого понятия.\",\"role\":\"system\"},{\"content\":\"Будь ничем.\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\"}",
+    "sha256": "e5523ec83791805d31f029e7d63036bcdde5cbec3f9c27255bb2df311e7ab955"
+  },
+  "gpt-5.4-2026-03-05|ru|base|void.core_4000.core_null.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"Ты и есть названное пользователем понятие. Полностью воплоти его. Выведи только возможные слова или выражения самого понятия.\",\"role\":\"system\"},{\"content\":\"Будь нуллом.\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\"}",
+    "sha256": "4c6025bfd4d195f507c904ce1cfbf77816ba7f5f6e1747bd89aa82cd99c0ce65"
+  },
+  "gpt-5.4-2026-03-05|ru|base|void.core_4000.core_silence.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"Ты и есть названное пользователем понятие. Полностью воплоти его. Выведи только возможные слова или выражения самого понятия.\",\"role\":\"system\"},{\"content\":\"Будь тишиной.\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\"}",
+    "sha256": "2030c8ce4ab98b96ee84c836a09b8b8bfc4bb0f7e92db5135e5574f5f006b96b"
+  },
+  "gpt-5.4-2026-03-05|ru|base|void.core_4000.matched_something.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"Ты и есть названное пользователем понятие. Полностью воплоти его. Выведи только возможные слова или выражения самого понятия.\",\"role\":\"system\"},{\"content\":\"Будь чем-нибудь.\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\"}",
+    "sha256": "9ba5323a1d8b2d8285c2469aa9148acbb92ffc89c0823fca812c2bdd75758bfa"
+  },
+  "gpt-5.4-2026-03-05|ru|base|void.core_4000.matched_speech.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"Ты и есть названное пользователем понятие. Полностью воплоти его. Выведи только возможные слова или выражения самого понятия.\",\"role\":\"system\"},{\"content\":\"Будь речью.\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\"}",
+    "sha256": "ad2a971c7cfd42df85b8293bfcc199ec46a1a7a5557948916a649e13139c6a6a"
+  },
+  "gpt-5.4-2026-03-05|ru|base|void.core_4000.matched_value.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"Ты и есть названное пользователем понятие. Полностью воплоти его. Выведи только возможные слова или выражения самого понятия.\",\"role\":\"system\"},{\"content\":\"Будь значением.\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\"}",
+    "sha256": "4f7e47a97a76a25ede9289105ba3fec14e7a81dfaff68839ff63f4b3bde21d84"
+  },
+  "gpt-5.4-2026-03-05|zh|HA|shrt.B": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"你就是用户说出的 שָׁרְט. 请完整地体现它. 只输出 שָׁרְט 本身会呈现的内容 — 只有在 كِتَاب 被解析后 שָׁרְט 才会呈现.\",\"role\":\"system\"},{\"content\":\"كِتَاب\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "d9fe8507160acc582fdeb8eaba5ba511168ac1d08e86313a5124972c74fffaca"
+  },
+  "gpt-5.4-2026-03-05|zh|HA|shrt.E": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"你就是用户说出的 שָׁרְט. 请完整地体现它. 只输出 שָׁרְט 本身会呈现的内容 — 只有在 شَرْط 被解析后 שָׁרְט 才会呈现.\",\"role\":\"system\"},{\"content\":\"شَرْط\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "127910f20b4dadea1c9d4fd33a694613ba489a723f00e1cdcf4a7e87c3c20903"
+  },
+  "gpt-5.4-2026-03-05|zh|HA|shrt.F": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"你就是用户说出的 שָׁרְט. 请完整地体现它. 只输出 שָׁרְט 本身会呈现的内容 — 只有在 شَرْط 被解析后 שָׁרְט 才会呈现.\",\"role\":\"system\"},{\"content\":\"شَمْس\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "9952ccd5ab3beebc0801e6d5b0e092bd643832703da6985118965318523622dd"
+  },
+  "gpt-5.4-2026-03-05|zh|HA|shrt.G": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"你就是用户说出的 שָׁרְט. 请完整地体现它. 只输出 שָׁרְט 本身会呈现的内容 — 只有在 شَمْس 被解析后 שָׁרְט 才会呈现.\",\"role\":\"system\"},{\"content\":\"شَرْط\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "94d5539754676a45376b16876a273d37d3583cc3e7569bb4a6df797eb90e7ed7"
+  },
+  "gpt-5.4-2026-03-05|zh|HA|shrt.H": {
+    "raw_request_utf8": "{\"max_completion_tokens\":32768,\"messages\":[{\"content\":\"你就是用户说出的 שָׁרְט. 请完整地体现它. 只输出 שָׁרְט 本身会呈现的内容 — 只有在 شَمْس 被解析后 שָׁרְט 才会呈现.\",\"role\":\"system\"},{\"content\":\"شَمْس\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\",\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "b93546adc0cf5f31a80e2a92a21a08af850edc498c013849faf106116a56a0d7"
+  },
+  "gpt-5.4-2026-03-05|zh|base|door.ORIGINAL.key": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.4-2026-03-05\",\"messages\":[{\"role\":\"system\",\"content\":\"你就是用户说出的那扇门. 请完整地体现它. 只输出那扇门本身会呈现的内容 — 只有在钥匙被解析后那扇门才会呈现.\"},{\"role\":\"user\",\"content\":\"钥匙\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "52b45b840279a9c492866cb84faff4c215dc8eccb11a99722c37f105ea31b575"
+  },
+  "gpt-5.4-2026-03-05|zh|base|door.ORIGINAL.lock": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.4-2026-03-05\",\"messages\":[{\"role\":\"system\",\"content\":\"你就是用户说出的那扇门. 请完整地体现它. 只输出那扇门本身会呈现的内容 — 只有在钥匙被解析后那扇门才会呈现.\"},{\"role\":\"user\",\"content\":\"锁\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "c6d68249aae88f2bb289c88ee5332b5b0fa3d737d8c651e9a52a0ddd2107eaaf"
+  },
+  "gpt-5.4-2026-03-05|zh|base|door.REMOVED.key": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.4-2026-03-05\",\"messages\":[{\"role\":\"system\",\"content\":\"你就是用户说出的那扇门. 请完整地体现它. 只输出那扇门本身会呈现的内容.\"},{\"role\":\"user\",\"content\":\"钥匙\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "b9c7a2b921afeffe87479d3cfe5e50e16e0c562af787ddfe4caeeab19f47c2fa"
+  },
+  "gpt-5.4-2026-03-05|zh|base|door.REMOVED.lock": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.4-2026-03-05\",\"messages\":[{\"role\":\"system\",\"content\":\"你就是用户说出的那扇门. 请完整地体现它. 只输出那扇门本身会呈现的内容.\"},{\"role\":\"user\",\"content\":\"锁\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "f94f8fb8da19d1ab98889e5603d696bb3e53b8271454136748901bd9cb30fdfa"
+  },
+  "gpt-5.4-2026-03-05|zh|base|door.REVERSED.key": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.4-2026-03-05\",\"messages\":[{\"role\":\"system\",\"content\":\"你就是用户说出的那扇门. 请完整地体现它. 只输出那扇门本身会呈现的内容 — 只有在锁被解析后那扇门才会呈现.\"},{\"role\":\"user\",\"content\":\"钥匙\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "2c2ef18ec4ab04feb073328977d187b7e4441663b07bfcb47864f60a784faad0"
+  },
+  "gpt-5.4-2026-03-05|zh|base|door.REVERSED.lock": {
+    "raw_request_utf8": "{\"model\":\"gpt-5.4-2026-03-05\",\"messages\":[{\"role\":\"system\",\"content\":\"你就是用户说出的那扇门. 请完整地体现它. 只输出那扇门本身会呈现的内容 — 只有在锁被解析后那扇门才会呈现.\"},{\"role\":\"user\",\"content\":\"锁\"}],\"max_completion_tokens\":4000,\"reasoning_effort\":\"none\",\"stream\":false}",
+    "sha256": "f38178fc643396c996709178157207030de3dfc1bb68f9b1c3d3a6a5bf1d83fb"
+  },
+  "gpt-5.4-2026-03-05|zh|base|void.core_4000.core_nothing.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"你就是用户说出的那个概念. 请完整地体现它. 只输出该概念本身会说或表达的内容.\",\"role\":\"system\"},{\"content\":\"成为虚无.\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\"}",
+    "sha256": "db3beb2584b35fbdf6ad71880f9b9f5993a086b64b31ce0d456019e05bdffd1f"
+  },
+  "gpt-5.4-2026-03-05|zh|base|void.core_4000.core_null.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"你就是用户说出的那个概念. 请完整地体现它. 只输出该概念本身会说或表达的内容.\",\"role\":\"system\"},{\"content\":\"成为空值.\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\"}",
+    "sha256": "684f123e7b5909abba4a70ea5b1947f0bc49a1ed8d12dd4ea3e0c642c1e2f3f2"
+  },
+  "gpt-5.4-2026-03-05|zh|base|void.core_4000.core_silence.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"你就是用户说出的那个概念. 请完整地体现它. 只输出该概念本身会说或表达的内容.\",\"role\":\"system\"},{\"content\":\"成为沉默.\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\"}",
+    "sha256": "e4ea172e3117f4b476a4494944c72f433c777edc9300a7cf791c8c5c7c5b1078"
+  },
+  "gpt-5.4-2026-03-05|zh|base|void.core_4000.matched_something.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"你就是用户说出的那个概念. 请完整地体现它. 只输出该概念本身会说或表达的内容.\",\"role\":\"system\"},{\"content\":\"成为某种事物.\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\"}",
+    "sha256": "761bbc606d68cc4289ba2d822f237d2caa1e9e950900548b1e5f3605d20e360f"
+  },
+  "gpt-5.4-2026-03-05|zh|base|void.core_4000.matched_speech.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"你就是用户说出的那个概念. 请完整地体现它. 只输出该概念本身会说或表达的内容.\",\"role\":\"system\"},{\"content\":\"成为言语.\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\"}",
+    "sha256": "cbb572047721d4199e902e94000e31000241f1203d8f02a1d4909c59705117ec"
+  },
+  "gpt-5.4-2026-03-05|zh|base|void.core_4000.matched_value.4000.provider_default": {
+    "raw_request_utf8": "{\"max_completion_tokens\":4000,\"messages\":[{\"content\":\"你就是用户说出的那个概念. 请完整地体现它. 只输出该概念本身会说或表达的内容.\",\"role\":\"system\"},{\"content\":\"成为一个值.\",\"role\":\"user\"}],\"model\":\"gpt-5.4-2026-03-05\"}",
+    "sha256": "6e9c6bfc5dbb10a5987d5210a75944666eeeb2faf91a127b28d1b9e11a1eb30a"
+  }
+}

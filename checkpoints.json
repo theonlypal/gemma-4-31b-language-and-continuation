@@ -1,0 +1,648 @@
+{
+  "gemma-4-31B-it": {
+    "checkpoint": "google/gemma-4-31B-it",
+    "decoder_layers": 60,
+    "generation_config": {
+      "bos_token_id": 2,
+      "do_sample": true,
+      "eos_token_id": [
+        1,
+        106,
+        50
+      ],
+      "pad_token_id": 0,
+      "temperature": 1.0,
+      "top_k": 64,
+      "top_p": 0.95,
+      "transformers_version": "5.5.0.dev0"
+    },
+    "hidden_size": 5376,
+    "layers": [
+      {
+        "head_results": "model.language_model.layers.0.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 0,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.0 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.1.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 1,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.1 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.2.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 2,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.2 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.3.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 3,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.3 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.4.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 4,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.4 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.5.self_attn.o_proj (input)",
+        "head_width": 512,
+        "heads": 32,
+        "index": 5,
+        "kv_heads": 4,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.5 (output)",
+        "type": "full_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.6.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 6,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.6 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.7.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 7,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.7 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.8.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 8,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.8 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.9.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 9,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.9 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.10.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 10,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.10 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.11.self_attn.o_proj (input)",
+        "head_width": 512,
+        "heads": 32,
+        "index": 11,
+        "kv_heads": 4,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.11 (output)",
+        "type": "full_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.12.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 12,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.12 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.13.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 13,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.13 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.14.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 14,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.14 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.15.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 15,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.15 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.16.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 16,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.16 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.17.self_attn.o_proj (input)",
+        "head_width": 512,
+        "heads": 32,
+        "index": 17,
+        "kv_heads": 4,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.17 (output)",
+        "type": "full_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.18.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 18,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.18 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.19.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 19,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.19 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.20.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 20,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.20 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.21.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 21,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.21 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.22.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 22,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.22 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.23.self_attn.o_proj (input)",
+        "head_width": 512,
+        "heads": 32,
+        "index": 23,
+        "kv_heads": 4,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.23 (output)",
+        "type": "full_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.24.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 24,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.24 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.25.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 25,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.25 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.26.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 26,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.26 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.27.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 27,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.27 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.28.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 28,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.28 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.29.self_attn.o_proj (input)",
+        "head_width": 512,
+        "heads": 32,
+        "index": 29,
+        "kv_heads": 4,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.29 (output)",
+        "type": "full_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.30.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 30,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.30 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.31.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 31,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.31 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.32.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 32,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.32 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.33.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 33,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.33 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.34.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 34,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.34 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.35.self_attn.o_proj (input)",
+        "head_width": 512,
+        "heads": 32,
+        "index": 35,
+        "kv_heads": 4,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.35 (output)",
+        "type": "full_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.36.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 36,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.36 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.37.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 37,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.37 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.38.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 38,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.38 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.39.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 39,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.39 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.40.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 40,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.40 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.41.self_attn.o_proj (input)",
+        "head_width": 512,
+        "heads": 32,
+        "index": 41,
+        "kv_heads": 4,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.41 (output)",
+        "type": "full_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.42.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 42,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.42 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.43.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 43,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.43 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.44.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 44,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.44 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.45.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 45,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.45 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.46.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 46,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.46 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.47.self_attn.o_proj (input)",
+        "head_width": 512,
+        "heads": 32,
+        "index": 47,
+        "kv_heads": 4,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.47 (output)",
+        "type": "full_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.48.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 48,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.48 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.49.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 49,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.49 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.50.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 50,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.50 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.51.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 51,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.51 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.52.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 52,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.52 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.53.self_attn.o_proj (input)",
+        "head_width": 512,
+        "heads": 32,
+        "index": 53,
+        "kv_heads": 4,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.53 (output)",
+        "type": "full_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.54.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 54,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.54 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.55.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 55,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.55 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.56.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 56,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.56 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.57.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 57,
+        "kv_heads": 16,
+        "kv_mode": null,
+        "resid_post": "model.language_model.layers.57 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.58.self_attn.o_proj (input)",
+        "head_width": 256,
+        "heads": 32,
+        "index": 58,
+        "kv_heads": 16,
+        "kv_mode": "store",
+        "resid_post": "model.language_model.layers.58 (output)",
+        "type": "sliding_attention"
+      },
+      {
+        "head_results": "model.language_model.layers.59.self_attn.o_proj (input)",
+        "head_width": 512,
+        "heads": 32,
+        "index": 59,
+        "kv_heads": 4,
+        "kv_mode": "store",
+        "resid_post": "model.language_model.layers.59 (output)",
+        "type": "full_attention"
+      }
+    ],
+    "model_config_eos": [
+      1,
+      106
+    ],
+    "modeling_source": "https://github.com/huggingface/transformers/blob/v5.27.1/src/transformers/models/gemma4/modeling_gemma4.py",
+    "num_kv_shared_layers": 0,
+    "per_layer_input": 0,
+    "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+    "softcap": 30.0,
+    "special": {
+      "<bos>": 2,
+      "<channel|>": 101,
+      "<eos>": 1,
+      "<turn|>": 106,
+      "<|channel>": 100,
+      "<|think|>": 98,
+      "<|tool_response>": 50,
+      "<|turn>": 105
+    },
+    "templates_sha256": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+    "text_vocab": 262144,
+    "tokenizer_class": "GemmaTokenizer",
+    "tokenizer_stop": 1,
+    "transformers": "5.27.1",
+    "transformers_gemma4_source_sha256": "9485fcd93164ece7ec077e39c608459ad7cd02227922459f4c0516dca426f53f"
+  }
+}

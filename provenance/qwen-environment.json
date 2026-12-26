@@ -1,0 +1,11 @@
+{
+  "python": "3.12.14",
+  "torch": "2.8.0",
+  "transformers": "4.56.2",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "dtype": "float32",
+  "device": "cpu",
+  "threads": 1,
+  "jacobian_lens_commit": "581d398613e5602a5af361e1c34d3a92ea82ba8e",
+  "jacobian_lens_declared_transformers_requirement": ">=5.5; this pilot tested the needed adapter and hooks under the frozen 4.56.2 environment without installing or upgrading dependencies"
+}

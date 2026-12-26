@@ -1,0 +1,41 @@
+{
+  "files": {
+    "chat_template.jinja": {
+      "blobId": "4741bf6e4132ba23a5537f9d6e74e9a6d613d7cd",
+      "rfilename": "chat_template.jinja",
+      "size": 18683
+    },
+    "config.json": {
+      "blobId": "5f291aa9973fbb38982f9bade924989edc7b895d",
+      "rfilename": "config.json",
+      "size": 4621
+    },
+    "generation_config.json": {
+      "blobId": "e605bb4523b1462ea9d9a3810b9e3ecf7ab7b1f6",
+      "rfilename": "generation_config.json",
+      "size": 208
+    },
+    "processor_config.json": {
+      "blobId": "5465974d23e1eca2c46c2809b26c997946ce0d90",
+      "rfilename": "processor_config.json",
+      "size": 1689
+    },
+    "tokenizer.json": {
+      "blobId": "1ff9f3e3439a939b971f9919e821bf87e835a503",
+      "lfs": {
+        "pointerSize": 133,
+        "sha256": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+        "size": 32169626
+      },
+      "rfilename": "tokenizer.json",
+      "size": 32169626
+    },
+    "tokenizer_config.json": {
+      "blobId": "6068e357379d36f823c377e30efb101fa2c67fe4",
+      "rfilename": "tokenizer_config.json",
+      "size": 3082
+    }
+  },
+  "id": "google/gemma-4-31B-it",
+  "sha": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+}

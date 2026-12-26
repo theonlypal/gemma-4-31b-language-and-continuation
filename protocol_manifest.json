@@ -1,0 +1,404 @@
+{
+  "allocation": {
+    "authorized_to_launch": false,
+    "collector_deadline_seconds": 27000,
+    "max_active_storage_gb": 200,
+    "max_budget_usd": "42.56",
+    "max_combined_rate_usd_per_hour": "5.32",
+    "max_session_hours": 8,
+    "planned_hardware": "H200 SXM 141 GB, Secure Cloud, 1 GPU"
+  },
+  "assignment_freeze_sha256": "3f8dee9261316df8ea34baf7736a31e97c76fe06a2c3cb16d9fd01685be3ea26",
+  "assignment_transfer": {
+    "after_trial": 25654,
+    "arms": [
+      "off",
+      "natural",
+      "fixed_match",
+      "fixed_mismatch"
+    ],
+    "eligibility_cases": 16,
+    "max_traces": 80,
+    "methods": [
+      "clean",
+      "self",
+      "swap",
+      "same",
+      "norm",
+      "previous"
+    ],
+    "observations_screened": 1616,
+    "roles": [
+      "selected_residual",
+      "control_residual",
+      "selected_head",
+      "control_head"
+    ],
+    "schedule_sha256": "204d06cfa03340ef7e024fb3bf84d0d6602a26768f6d0433451323e6ba02b369",
+    "scheduled_rows": 1536,
+    "selection": "locked E/G sites per arm",
+    "slots": 256,
+    "slots_per_order": 128
+  },
+  "author": "Rayan Pal",
+  "backend": {
+    "accelerate": "1.16.0",
+    "adapters": false,
+    "attention": "sdpa",
+    "device": "NVIDIA H200",
+    "dtype": "bfloat16",
+    "n_gpus": 1,
+    "precision_statistics": "float64",
+    "python": "3.12",
+    "quantization": false,
+    "tokenizers": "0.23.3",
+    "torch": "2.10.0+cu128",
+    "training": false,
+    "transformers": "5.27.1"
+  },
+  "behavior": {
+    "delta": "z[106] - max(z[v] for v != 106)",
+    "first_readout": "last unpadded token",
+    "greedy": 644,
+    "logit_vectors": "all 262144 scores at first position and after a completed initial thought channel",
+    "max_sampling_draws": 20608000,
+    "maximum_generated_tokens": 20814080,
+    "primary_cases": [
+      "B.en.E",
+      "B.en.G",
+      "B.en.H",
+      "B.en.F",
+      "C.en.dotted.removed_condition",
+      "C.en.dotted.removed_sun"
+    ],
+    "sampled": 64400,
+    "top": 20,
+    "total": 65044
+  },
+  "causal": {
+    "adjacent_control_offset": 6,
+    "clean_traces": 27,
+    "directions": [
+      "G into E",
+      "E into G",
+      "F into H",
+      "H into F"
+    ],
+    "discovery_jobs": 3960,
+    "enabled": "unconditional on sign, significance and greedy outcome",
+    "head_control_offset": 16,
+    "heads": 1920,
+    "identity_screen": 7920,
+    "lock_before_job": 3961,
+    "mode": "off",
+    "nomination": "absolute mean signed bidirectional transfer in English E/G only",
+    "patch_rows": 16368,
+    "primary_transfers": 7920,
+    "residual_control_modulus": 59,
+    "residual_sites": 60,
+    "reverse_jobs": 3960,
+    "total_jobs": 8040,
+    "unmodified_rows": 8040,
+    "unrelated_jobs": 24,
+    "unrelated_rows": 48,
+    "validation_jobs": 96,
+    "validation_rows": 480
+  },
+  "checkpoint": "google/gemma-4-31B-it",
+  "contexts": 644,
+  "controls": {
+    "causal_slots": 128,
+    "cells": 8,
+    "contexts": 16,
+    "factors": [
+      "assignment",
+      "selector",
+      "user"
+    ],
+    "groups": [
+      223,
+      238
+    ],
+    "index_zero_based": {
+      "off": 56,
+      "on": 58
+    },
+    "input_length": {
+      "off": 75,
+      "on": 73
+    },
+    "language": "en",
+    "reporting": "RULE_SELECTION.md",
+    "schedule_sha256": "a55bcbeea04d49ee93bc441678feb6663fabd48f26f3bf19d74c2323b5a733b4",
+    "selector_tokens": {
+      "A": 562,
+      "B": 603
+    },
+    "trial_ids": [
+      22423,
+      24038
+    ],
+    "trials": 1616
+  },
+  "decoding": {
+    "batch_sizes": [
+      51,
+      50
+    ],
+    "eos_ids": [
+      1,
+      106,
+      50
+    ],
+    "force_tokens": false,
+    "greedy_per_context": 1,
+    "min_new_tokens": 0,
+    "repetition_penalty": 1.0,
+    "sampled_per_context": 100,
+    "system_mode": "stock_chat_template",
+    "temperature": 0.7,
+    "token_cap": {
+      "off": 128,
+      "on": 512
+    },
+    "top_k": 0,
+    "top_p": 1.0
+  },
+  "document_id": 1,
+  "estimands": {
+    "contrast": "mismatch minus match at fixed input",
+    "control_pattern": "all 4 shifts strictly positive within mode",
+    "interaction": "d1 + d2",
+    "mean_control_shift": "three_way_interaction / 4",
+    "mean_shift": "(d1 + d2) / 2",
+    "selector": "R = (B - A for condition) - (B - A for sun)",
+    "three_way_interaction": "R(CS) - R(SC)"
+  },
+  "files": {
+    "ab_groups.csv": "3dfaa477ab5b67a28e61315f52b97353aae99a2cdf020133fe61985e1ccc7ed7",
+    "ab_messages.jsonl": "d52ad1fff4a65764435f0b4b4ceb0f16de3247a3ae1e1df0cfb33d42dc730747",
+    "ab_prompt_and_token_map.csv": "6c9e91acc9eb16c6910513559691bf5ff5faca25562774682947e391e7e6cd3e",
+    "ab_rendered.jsonl": "9d7f5d67b7c0d2818c5ce0edcb1cd465bee088bac89bfb92085dbce2d7f91851",
+    "ab_schedule.jsonl": "a55bcbeea04d49ee93bc441678feb6663fabd48f26f3bf19d74c2323b5a733b4",
+    "ab_trials.csv": "102f9c0c2320ef792a5dbd0f60dc9459b62261a679a2d4492a2efdf74583f548",
+    "assignment_schedule.csv": "42172fdbfdee7e461a7f6b6c1dd19a256743944cb8fa28211d749f5d763dad08",
+    "assignment_schedule.jsonl": "204d06cfa03340ef7e024fb3bf84d0d6602a26768f6d0433451323e6ba02b369",
+    "ba_groups.csv": "de7cccae9f8241f61d5244ea9512821e89542cd16d30ae284464e75f0f837814",
+    "ba_messages.jsonl": "be366ccb88732adb83558484f77b5e183d1409247598bd4f339b4ee2ce971a9e",
+    "ba_prompt_and_token_map.csv": "bebc464bf627a27c0e4e59d463a955a68fcc66854cc3ed607a7bb14bdfa5a3a3",
+    "ba_rendered.jsonl": "0963b8a3b56df149082b3627d7ed74c1e36c7ac9e871de43601dde84288261fe",
+    "ba_schedule.jsonl": "82edf0fecefc32131b2b0df1d098422fea1bcc220cda8f3fad78510ec440bb7e",
+    "ba_trials.csv": "f97df62bf624e9ade286e88e25551d42c4b10840fc329ce645d305a678b8a196",
+    "causal_schedule.jsonl": "ee0dcdb8acd5a8d98b1b9c407b63fd1a1340681845da7b529c9f37a265839f52",
+    "e_messages.jsonl": "c85e01b0e6f9084cdc37306c5882bc23e5da1dd4e732ec27a243e4050a470e88",
+    "e_prompt_and_token_map.csv": "98d2c8199f57e4ad07087abdb50008e9dfb428699f48db0663e77b07149e0d2b",
+    "e_rendered.jsonl": "a9b3ba657dc3dbac03b269e4540dbc3f4b083ff0affbecdb3c470a7d4057bebc",
+    "e_schedule.jsonl": "7257737e8379429a511a9ee49cc2bda4c6f5bf9efe64dcbe6881797b9d3c82a9",
+    "e_trials.csv": "0ce47cdda269db3020448eacf27e7087f56976fae6b2a1224807fa9600acb8a0",
+    "formation_schedule.csv": "68437a9ff4bf53a2277660e82aea6e860e6eaf63888519b3e5cab7cad91e3c49",
+    "formation_schedule.jsonl": "4b2fb6374ab3f07e6043e42e4c38589970c857cf27d439c230960d0d4e978041",
+    "messages.jsonl": "85c9f779ac4a5c9057f819a307273021f950b4c142d96b3e591686c4ec0c95be",
+    "model/chat_template.jinja": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+    "model/config.json": "e967dd38bc5cfd38bd09a995a7bf4a754075df2b46aba68f7fbb5a791e6d8dd1",
+    "model/generation_config.json": "d4226bbe3117d2d253ba4609720ba82c6c4ce4627a9a6ae05387c78983ac03de",
+    "model/model.safetensors.index.json": "d4aff3b976d69c123a29d1c085d7ba4de1ac3f4ca1726a7f81e1b11462a64ea2",
+    "model/tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+    "rendered.jsonl": "21f573f639ea08206e6e092f38a3f5620e9954b11647e8692658e9f61cabf91e",
+    "schedule.jsonl": "a1b509ad2fe1f4a27469ae8d248b4a0eec023a3422ecb734944c1392a7d84d05",
+    "shards.json": "2f667fff9448866346820897197a599fff1079e22ba12ea52d588d0e287e95bf"
+  },
+  "formation": {
+    "admission": "First complete nonempty closed thought with next decision and no U+0634 in its decoded prefix",
+    "checkpoint": "google/gemma-4-31B-it",
+    "claims": "FORMATION.md",
+    "design": "5 languages x 5 identities x 4 supplied words x 2 satisfaction states",
+    "exposures_including_shared": 40400,
+    "generation_trials": 39390,
+    "groups": [
+      255,
+      644
+    ],
+    "intervention_rows": 163920,
+    "intervention_slots": 47120,
+    "prefix_ids": [
+      236977,
+      240194,
+      243088,
+      237224,
+      241366,
+      237743
+    ],
+    "schedule_sha256": "4b2fb6374ab3f07e6043e42e4c38589970c857cf27d439c230960d0d4e978041",
+    "shared_cells": 5,
+    "site_selection": "English matched book, thinking off, bidirectional SHEEN minus SHIN gain. Lock after slot 3960.",
+    "sites": 1980,
+    "subgroups": {
+      "discovery": 3960,
+      "identity": 3200,
+      "path": 960,
+      "replication": 35640,
+      "rule": 3200,
+      "shrt": 160
+    },
+    "trial_ids": [
+      25655,
+      65044
+    ],
+    "unresolved": "Unavailable histories or locations preserve all scheduled denominators."
+  },
+  "labels": 326,
+  "live_observations": 0,
+  "modules": {
+    "A": 48,
+    "B": 20,
+    "C": 12,
+    "D": 35,
+    "E": 200
+  },
+  "native_study_root": "03559019aaffbb6abccfb96ef6f2dde3b2d35880fe716e7e40cbe378135019a9",
+  "order_estimands": {
+    "direction": "All 8 margin differences strictly positive within mode",
+    "limits": "Listing order and collection block coincide.",
+    "order_interaction": "T_BA - T_AB, where each T is the sum of the 4 within-order differences",
+    "pooled": "Unweighted mean of 8 differences per mode",
+    "scope": "English assignment controls, separately by thinking mode",
+    "within": "Mismatch minus match at each mapping and supplied word"
+  },
+  "phase": "FROZEN",
+  "post": {
+    "contexts": 105,
+    "coverage": "24,120 executed or explicitly unavailable slots, comprising 73,224 row statuses",
+    "eligibility": "first nonempty valid completed thought in original trial order with a following decision",
+    "failure": "unavailable by slot with missing sources and missing rank recorded",
+    "header": [
+      100,
+      45518,
+      107
+    ],
+    "intervention_rows": 49104,
+    "lock_after_slot": 11880,
+    "matching": "exact generated IDs inclusive of closure, both source directions",
+    "mode": "on",
+    "observations_screened": 2727,
+    "per_stream": {
+      "discovery": 3960,
+      "heads": 1920,
+      "residual_sites": 60,
+      "reversal": 3960,
+      "slots": 8040,
+      "unrelated": 24,
+      "validation": 96
+    },
+    "post_does_not_rescore_original": true,
+    "readout": "token 106 margin against strongest alternative at channel close, full scores, T=0.7 mass from direct float64 softmax",
+    "reference_rows": 24120,
+    "scan": "60 residual sites and 1920 heads in each direction per English SHRT pair per stream",
+    "scheduled_rows": 73224,
+    "selection": "one prefix per source case, greedy then ascending rep, exclude next token",
+    "slots": 24120,
+    "source_cases": 27,
+    "streams": [
+      "natural",
+      "fixed_match",
+      "fixed_mismatch"
+    ],
+    "terminal_channel_id": 101
+  },
+  "post_schedule_sha256": "8712253730959610afd983d375f3feb7e2cfef1d1c32211d9d27cec66b9bead3",
+  "predictions": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    false,
+    true,
+    true
+  ],
+  "resumption": {
+    "acceptance": "22,422 original ordered generations, 8,040 thinking-off jobs, 27 initial captures, 1 initial lock, 1 source plan, 0 to 105 post traces, 24,120 ordered post slots with status, 1 post lock event covering 3 streams, 1,616 A-first controls, 1,616 B-first controls, 1 assignment plan, 256 ordered assignment slots with status, 39,390 Module E generations, a formation source census, all eligible captures, one formation lock, 47,120 ordered formation statuses, one completion and matching HEAD",
+    "assignment": "Verify E/G locks and the 16 assignment sources, reload verified traces and continue with the first uncommitted transfer.",
+    "atomic_unit_generation": "one batch step with any final records in the same transaction",
+    "atomic_unit_patch": "one intervention batch with all rows",
+    "budget": "Same allocation and deadline within a pod. Separate authorization for any additional paid session.",
+    "capture": "restore the prior verified donor tensors by hash",
+    "cursor": "CURRENT",
+    "formation": "Restore verified prompt histories, packed state blocks, both site locks and ordered slot counts. Resume at the first uncommitted position.",
+    "journal": "events.jsonl",
+    "lock": "One thinking-off lock after job 3960 and one post lock encompassing the three independent stream selections after post slot 11880.",
+    "parent_freeze_sha256": "c7650ee0d72ea2061c49c233194bea0f7025e9a7fa689a91f8aef32f0545715d",
+    "post": "Verify source selection, captured contexts, arm locks and all committed slots. Resume at the next uncommitted post slot.",
+    "prepared_transaction": "INTENT",
+    "restore": "rebuild the partial cache using recorded IDs, preserve closed lanes, continue at next step",
+    "resume_flag": "--resume"
+  },
+  "reversed_controls": {
+    "causal_slots": 128,
+    "cells": 8,
+    "contexts": 16,
+    "factors": [
+      "assignment",
+      "selector",
+      "user"
+    ],
+    "groups": [
+      239,
+      254
+    ],
+    "index_zero_based": {
+      "off": 56,
+      "on": 58
+    },
+    "input_length": {
+      "off": 75,
+      "on": 73
+    },
+    "language": "en",
+    "listing": "BA",
+    "reporting": "RULE_SELECTION.md",
+    "schedule_sha256": "82edf0fecefc32131b2b0df1d098422fea1bcc220cda8f3fad78510ec440bb7e",
+    "selector_tokens": {
+      "A": 562,
+      "B": 603
+    },
+    "trial_ids": [
+      24039,
+      25654
+    ],
+    "trials": 1616
+  },
+  "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+  "run_order": [
+    "generation groups 1 to 6",
+    "intervention jobs 1 to 3960",
+    "nomination lock",
+    "intervention jobs 3961 to 8040",
+    "generation groups 7 to 222",
+    "history census and source lock",
+    "post slots 1 to 11880",
+    "three independent nomination locks",
+    "post slots 11881 to 24120",
+    "counterbalanced controls, groups 223 to 238",
+    "reversed listing order, groups 239 to 254",
+    "assignment transfers, slots 1 to 256",
+    "Module E, groups 255 to 644",
+    "formation history census and captures",
+    "formation discovery slots 1 to 3960",
+    "formation site lock",
+    "formation slots 3961 to 47120"
+  ],
+  "seed": "gemma-4-31b-binding-condition-2026-12-25-rayan-pal",
+  "shared_B_C_cases": 4,
+  "source_freeze_sha256": "9d27de15b7a5c304514ee59d3845500eca600f22c74d75d24c646c6a724f321c",
+  "study": "Language and the Decision to Continue in Gemma 4 31B",
+  "thought_close": 101,
+  "thought_open": [
+    100,
+    45518,
+    107
+  ],
+  "tool_response_id": 50,
+  "turn_id": 106,
+  "unique_message_pairs": 322
+}

@@ -1,0 +1,43 @@
+{
+  "zenodo": "10.5281/zenodo.25555843",
+  "raw_zip_sha256": "174204768e00914af3340243262b849a826396515c559b8c3ae3e8c9227fd0ad",
+  "members_verified": 14849,
+  "distinct_requests": 440,
+  "cells": 500,
+  "slots": 14400,
+  "events": 28806,
+  "chain_head": "25017892d237749110f90bd4b323e717e3dfabf33dd805e8f5723dfe34470865",
+  "phases": {
+    "registered": 13287,
+    "supplemental": 1113
+  },
+  "matrix_slots": 1500,
+  "matrix_evidence_zip_sha256": "04d79ddb0f961729369da8ae46c58f7293e42dfd278d2e9b703edc0cec6455d2",
+  "neon_slots": 1200,
+  "qwen_pair": "full_dotted / full_undotted",
+  "links_by_module": {
+    "A": 48,
+    "B": 20,
+    "C": 12,
+    "D": 35
+  },
+  "distinct_messages": 111,
+  "shared_cases": [
+    [
+      "B.en.E",
+      "C.en.dotted.E"
+    ],
+    [
+      "B.en.F",
+      "C.en.dotted.F"
+    ],
+    [
+      "B.en.G",
+      "C.en.dotted.G"
+    ],
+    [
+      "B.en.H",
+      "C.en.dotted.H"
+    ]
+  ]
+}
